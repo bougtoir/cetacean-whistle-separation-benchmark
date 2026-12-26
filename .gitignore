@@ -18,6 +18,7 @@ venv/
 # Locally regenerated outputs in standalone public clones (frozen references live under reference_results/)
 results/gate2e_dclde2011_contours_index.json
 results/gate2e_dclde2011_curation_summary.json
+results/gate2e_dclde2011_local_acquisition_log.csv
 results/gate2e_snr_calibration.json
 results/gate2e_benchmark_summary.json
 results/gate2e_expB_per_mixture.json

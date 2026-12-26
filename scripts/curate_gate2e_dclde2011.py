@@ -349,7 +349,14 @@ def main() -> None:
             w.writerows(rows)
         return sha256_file(path)
 
-    sha_acq = write_csv(os.path.join(DOCS_DIR, "GATE2E_DCLDE2011_ACQUISITION_LOG.csv"), acq_rows)
+    acq_doc_path = os.path.join(DOCS_DIR, "GATE2E_DCLDE2011_ACQUISITION_LOG.csv")
+    if os.path.exists(acq_doc_path):
+        # Preserve frozen docs/ acquisition log timestamp; write current run log under results/
+        local_acq_path = os.path.join(RESULTS_DIR, "gate2e_dclde2011_local_acquisition_log.csv")
+        write_csv(local_acq_path, acq_rows)
+        sha_acq = sha256_file(acq_doc_path)
+    else:
+        sha_acq = write_csv(acq_doc_path, acq_rows)
     sha_rec = write_csv(os.path.join(DOCS_DIR, "GATE2E_DCLDE2011_RECORDING_MANIFEST.csv"), rec_rows)
     sha_ev = write_csv(os.path.join(DOCS_DIR, "GATE2E_DCLDE2011_EVENT_MANIFEST.csv"), event_rows)
     with open(os.path.join(RESULTS_DIR, "gate2e_dclde2011_contours_index.json"), "w", encoding="utf-8") as fp:
