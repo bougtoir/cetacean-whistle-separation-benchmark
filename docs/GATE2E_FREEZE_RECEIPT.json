@@ -1,0 +1,102 @@
+{
+  "utc_frozen": "2026-12-24T00:25:05Z",
+  "protocol_version": "gate2e-v1.0",
+  "task_scope": "bounded_engineering_benchmark",
+  "frozen_code_git_sha": "2419c3bfe877b9907ec67d743a4efede99096c31",
+  "expected_config_sha256": "6035dcb5605318dcc8641f0b913e2697b837ac1f347ec8308b7c15774bf89496",
+  "manifest_sha256": {
+    "docs/GATE2E_DCLDE2011_ACQUISITION_LOG.csv": "c91cfa62a3cc01e753ddba76ee6e0982a23b6aa02bee3b5ce5bf9f001c470f7f",
+    "docs/GATE2E_DCLDE2011_RECORDING_MANIFEST.csv": "c6fbe236d2f1f5dace83f2f1a87e9f9547252fc721fa3bd25b5d4870688f92bd",
+    "docs/GATE2E_DCLDE2011_EVENT_MANIFEST.csv": "902daa5a10c73f5257dc4ccc471c034ae39ee3d843780a1d4a6d860a8e7ed372",
+    "docs/RECONCILED_RECORDING_INVENTORY.csv": "f2d27e0208d9f706af7fe1b9995883e0dec3d3d3c9305a2e3e2414b703181c55"
+  },
+  "config_snapshot": {
+    "protocol_version": "gate2e-v1.0",
+    "task_scope": "bounded_engineering_benchmark",
+    "gate2e_author_approved": true,
+    "legacy_confirmatory_gate2_status": "DATA_HOLD",
+    "random_seed": 20261224,
+    "cpu_wall_hour_cap": 2.0,
+    "gpu_allowed": false,
+    "stft": {
+      "physical_window_s": 0.0106667,
+      "overlap_fraction": 0.75
+    },
+    "exp_a_synthetic": {
+      "sr_hz": 96000,
+      "duration_s": 0.6,
+      "n_seeds_per_cell": 30,
+      "overlap_regimes": [
+        "low",
+        "medium",
+        "high_crossing"
+      ],
+      "sir_db_grid": [
+        -5.0,
+        0.0,
+        5.0
+      ],
+      "snr_db_grid": [
+        -5.0,
+        0.0,
+        5.0,
+        10.0,
+        20.0,
+        "inf"
+      ],
+      "extra_noise_types": [
+        "colored_pink",
+        "impulsive_ping"
+      ],
+      "bandlimit_hz": [
+        500.0,
+        7500.0
+      ],
+      "unseen_fm_family": "piecewise_inflected",
+      "primary_contrasts_holm_alpha": 0.05,
+      "practical_gain_reference_db": 1.5
+    },
+    "exp_b_azores_dev_cv": {
+      "sr_hz": 96000,
+      "n_group_folds": 5,
+      "sir_db_grid": [
+        -5.0,
+        0.0,
+        5.0
+      ],
+      "include_background_negative_control": true
+    },
+    "exp_c_dclde2011_stress": {
+      "c1_cohorts": [
+        {
+          "name": "SoCal_Tursiops_vs_Delphinus",
+          "region": "SoCal_Bight",
+          "target_species": "Tursiops_truncatus",
+          "interf_species": "Delphinus_spp",
+          "n_folds": 3
+        },
+        {
+          "name": "Palmyra_Tursiops_vs_Peponocephala",
+          "region": "Palmyra_Atoll",
+          "target_species": "Tursiops_truncatus",
+          "interf_species": "Peponocephala_electra",
+          "n_folds": 3
+        }
+      ],
+      "c1_sir_db": 0.0,
+      "c2_t4_tracking": {
+        "window_s": 10.0,
+        "min_contours_per_window": 3,
+        "max_windows_per_stratum": 6,
+        "match_min_time_overlap_s": 0.1,
+        "match_max_freq_err_hz": 1500.0
+      }
+    },
+    "frozen_manifests": [
+      "docs/GATE2E_DCLDE2011_ACQUISITION_LOG.csv",
+      "docs/GATE2E_DCLDE2011_RECORDING_MANIFEST.csv",
+      "docs/GATE2E_DCLDE2011_EVENT_MANIFEST.csv",
+      "docs/RECONCILED_RECORDING_INVENTORY.csv"
+    ]
+  }
+}

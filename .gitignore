@@ -1,0 +1,33 @@
+# Third-party raw audio datasets (persisted locally with acquisition_ledger.json, never committed to repo)
+data/raw
+data/raw/
+data/raw/watkins_hf/*.parquet
+data/raw/external/*.zip
+data/raw/external_candidates/*.zip
+data/raw/external_candidates/dclde2011/
+data/raw/external_candidates/gate1_7_metadata/
+data/raw/external/*.wav
+data/raw/external/*/*.wav
+data/raw/external/*/*.flac
+data/raw/external/*/*.mp3
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# Locally regenerated outputs in standalone public clones (frozen references live under reference_results/)
+results/gate2e_dclde2011_contours_index.json
+results/gate2e_dclde2011_curation_summary.json
+results/gate2e_snr_calibration.json
+results/gate2e_benchmark_summary.json
+results/gate2e_expB_per_mixture.json
+results/gate2e_expC1_per_mixture.json
+results/gate2e_1_benchmark_summary.json
+results/gate2e_1_manifest_summary.json
+results/gate2e_1_expB_per_mixture.json
+results/gate2e_1_expC1_per_mixture.json
+results/gate2e_1_expC2_per_window.json
+results/manuscript_canonical_numbers.json
+results/manuscript_build_audit.json
+figures/
+manuscript/

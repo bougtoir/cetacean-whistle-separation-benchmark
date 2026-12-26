@@ -1,0 +1,11 @@
+# Exact pinned CPU-only Python environment for Gate 2E / 2E.1 reproduction
+# Tested on Python 3.10.12 (Ubuntu Linux, 0 GPU)
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+soundfile==0.14.0
+matplotlib==3.10.9
+PyYAML==6.0.2
+python-docx==1.2.0
+pytest==9.2.0
+requests==2.34.2

@@ -1,0 +1,2173 @@
+{
+  "utc_completed": "2026-12-24T06:03:31Z",
+  "preflight": {
+    "git_sha": "e41a3b8d3d4e29e795841a56e1021576db803b6f",
+    "frozen_code_git_sha": "6c20370a467311f3bbe1c58801507d0a9aa87609",
+    "git_dirty": false,
+    "config_sha256": "4403551938919bab2cbea48f37b98b4d5fdca50a55e879f6e7f82b6cfaba715a",
+    "manifests_verified": 7,
+    "c2_train_deployments": 14,
+    "c2_eval_deployments": 17,
+    "task_scope": "bounded_engineering_benchmark_followup"
+  },
+  "total_runtime_s": 2466.65,
+  "peak_ram_mb": 1840.1,
+  "exp_c2": {
+    "runtime_s": 2258.95,
+    "train_deployments_primary": [
+      "Palmyra_Atoll:Palmyra_TowedArray:2006-10-24",
+      "Palmyra_Atoll:Palmyra_TowedArray:2006-11-03",
+      "Palmyra_Atoll:Palmyra_TowedArray:2007-09-25",
+      "Palmyra_Atoll:Palmyra_TowedArray:2007-09-28",
+      "Palmyra_Atoll:Palmyra_TowedArray:2007-10-04",
+      "Palmyra_Atoll:Palmyra_TowedArray:2007-10-12",
+      "SoCal_Bight:CalCOFI_TowedArray:2004-11-14",
+      "SoCal_Bight:CalCOFI_TowedArray:2006-04-13",
+      "SoCal_Bight:RP_FLIP_Array:2006-10-15",
+      "SoCal_Bight:SC03_TowedArray:2006-05-16",
+      "SoCal_Bight:SCI_DippedHydrophone:2006-08-14",
+      "SoCal_Bight:SCI_DippedHydrophone:2006-08-15",
+      "SoCal_Bight:SCI_DippedHydrophone:2006-08-16",
+      "SoCal_Bight:SCI_DippedHydrophone:2006-08-17"
+    ],
+    "train_deployments_sens15": [
+      "SoCal_Bight:CalCOFI_TowedArray:2004-11-14",
+      "SoCal_Bight:CalCOFI_TowedArray:2006-04-13",
+      "SoCal_Bight:RP_FLIP_Array:2006-10-15",
+      "SoCal_Bight:SC03_TowedArray:2006-05-16",
+      "SoCal_Bight:SCI_DippedHydrophone:2006-08-15",
+      "SoCal_Bight:SCI_DippedHydrophone:2006-08-16"
+    ],
+    "eval_deployments": [
+      "Mid_Atlantic:AMAPPS_TowedArray:2011-07-13",
+      "Mid_Atlantic:AMAPPS_TowedArray:2011-07-14",
+      "Palmyra_Atoll:Palmyra_TowedArray:2006-08-03",
+      "Palmyra_Atoll:Palmyra_TowedArray:2006-08-08",
+      "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24",
+      "Palmyra_Atoll:Palmyra_TowedArray:2007-09-27",
+      "Palmyra_Atoll:Palmyra_TowedArray:2007-10-01",
+      "Palmyra_Atoll:Palmyra_TowedArray:2007-10-11",
+      "SoCal_Bight:CalCOFI_TowedArray:2007-04-06",
+      "SoCal_Bight:CalCOFI_TowedArray:2007-06-30",
+      "SoCal_Bight:CalCOFI_TowedArray:2007-07-13",
+      "SoCal_Bight:CalCOFI_TowedArray:2008-08-19",
+      "SoCal_Bight:CalCOFI_TowedArray:2008-08-20",
+      "SoCal_Bight:CalCOFI_TowedArray:2008-08-24",
+      "SoCal_Bight:CalCOFI_TowedArray:2008-08-26",
+      "SoCal_Bight:CalCOFI_TowedArray:2008-10-29",
+      "SoCal_Bight:SoCal_SmallBoat:2011-01-08"
+    ],
+    "all_windows_strict": {
+      "n_windows_total": 246,
+      "n_active_windows": 229,
+      "n_no_annotated_windows": 17,
+      "n_active_deployments": 17,
+      "frontends": {
+        "raw": {
+          "deployment_macro_f1": 0.37116286933217824,
+          "window_macro_f1": 0.3761521743720032,
+          "micro_f1": 0.3828947368421053,
+          "micro_precision": 0.672365988909427,
+          "micro_recall": 0.26766004415011035,
+          "mean_coverage": 0.6147568623767462,
+          "mean_freq_rmse_hz": 206.47550322769706,
+          "active_fp_per_min": 18.5764192139738,
+          "zero_detection_active_windows": 11,
+          "no_annotated_windows_n": 17,
+          "no_annotated_total_fa": 15,
+          "no_annotated_fa_per_min": 5.294117647058823,
+          "total_fragmented_gt": 186
+        },
+        "M0_bandpass": {
+          "deployment_macro_f1": 0.38352750750266557,
+          "window_macro_f1": 0.38705094677298957,
+          "micro_f1": 0.39008961518186613,
+          "micro_precision": 0.6877323420074349,
+          "micro_recall": 0.27225901398086827,
+          "mean_coverage": 0.6256999045756233,
+          "mean_freq_rmse_hz": 207.67372527478375,
+          "active_fp_per_min": 17.60698689956332,
+          "zero_detection_active_windows": 13,
+          "no_annotated_windows_n": 17,
+          "no_annotated_total_fa": 2,
+          "no_annotated_fa_per_min": 0.7058823529411764,
+          "total_fragmented_gt": 195
+        },
+        "M1p_wiener_target_only": {
+          "deployment_macro_f1": 0.34160089200491717,
+          "window_macro_f1": 0.34528450094239166,
+          "micro_f1": 0.33649745494565964,
+          "micro_precision": 0.6672122204037098,
+          "micro_recall": 0.22498160412067697,
+          "mean_coverage": 0.5799765181449547,
+          "mean_freq_rmse_hz": 221.12949242970672,
+          "active_fp_per_min": 15.982532751091703,
+          "zero_detection_active_windows": 16,
+          "no_annotated_windows_n": 17,
+          "no_annotated_total_fa": 1,
+          "no_annotated_fa_per_min": 0.3529411764705882,
+          "total_fragmented_gt": 131
+        },
+        "M3_nmf_target_only": {
+          "deployment_macro_f1": 0.3991911943944617,
+          "window_macro_f1": 0.40302304104139414,
+          "micro_f1": 0.4143790849673203,
+          "micro_precision": 0.7158988256549232,
+          "micro_recall": 0.29157468727005154,
+          "mean_coverage": 0.6267646189335883,
+          "mean_freq_rmse_hz": 213.20004397429065,
+          "active_fp_per_min": 16.480349344978166,
+          "zero_detection_active_windows": 15,
+          "no_annotated_windows_n": 17,
+          "no_annotated_total_fa": 1,
+          "no_annotated_fa_per_min": 0.3529411764705882,
+          "total_fragmented_gt": 192
+        },
+        "M3_nmf_sens_clean15": {
+          "deployment_macro_f1": 0.35908644273781853,
+          "window_macro_f1": 0.36058277745086914,
+          "micro_f1": 0.36615177971793145,
+          "micro_precision": 0.6784469885515182,
+          "micro_recall": 0.25073583517292125,
+          "mean_coverage": 0.5989333915962185,
+          "mean_freq_rmse_hz": 208.4214054892995,
+          "active_fp_per_min": 16.925764192139738,
+          "zero_detection_active_windows": 17,
+          "no_annotated_windows_n": 17,
+          "no_annotated_total_fa": 2,
+          "no_annotated_fa_per_min": 0.7058823529411764,
+          "total_fragmented_gt": 112
+        },
+        "TF_ridge_mask": {
+          "deployment_macro_f1": 0.24066440272168818,
+          "window_macro_f1": 0.25238379230482105,
+          "micro_f1": 0.2805402087170043,
+          "micro_precision": 0.21052146674037223,
+          "micro_recall": 0.420345842531273,
+          "mean_coverage": 0.7752320150386495,
+          "mean_freq_rmse_hz": 707.5683910332385,
+          "active_fp_per_min": 224.5152838427948,
+          "zero_detection_active_windows": 0,
+          "no_annotated_windows_n": 17,
+          "no_annotated_total_fa": 607,
+          "no_annotated_fa_per_min": 214.23529411764704,
+          "total_fragmented_gt": 1732
+        }
+      },
+      "paired_M3_minus_raw_deployment": {
+        "n_groups": 17,
+        "mean": 0.02802832506228352,
+        "median": 0.01057502032789448,
+        "ci95_lo": -0.003911697449877671,
+        "ci95_hi": 0.07188014740573541,
+        "wilcoxon_p": 0.2068939208984375
+      },
+      "paired_M3_minus_Wiener_deployment": {
+        "n_groups": 17,
+        "mean": 0.0575903023895446,
+        "median": 0.040189609814767546,
+        "ci95_lo": 0.03002521495490186,
+        "ci95_hi": 0.08680486925398959,
+        "wilcoxon_p": 0.0013427734375
+      },
+      "paired_M3sens15_minus_raw_deployment": {
+        "n_groups": 17,
+        "mean": -0.012076426594359618,
+        "median": -0.02662211083263713,
+        "ci95_lo": -0.043609266606219714,
+        "ci95_hi": 0.03319520534642456,
+        "wilcoxon_p": 0.0347900390625
+      },
+      "loo_M3_minus_raw_range": [
+        0.010134487042423632,
+        0.03306264816102859
+      ],
+      "per_deployment_m3_minus_raw": {
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-13": 0.010984232187750909,
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-14": 0.018407128933444705,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-03": 0.01057502032789448,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-08": 0.04832821312174318,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24": 0.013245896100253007,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-27": -0.01844179230519466,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-01": 0.0008849927260442536,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-11": -0.02607803067213299,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-04-06": 0.3143297333800418,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-06-30": -0.05252084451763761,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-07-13": 0.13806676873049273,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-19": 0.021190476190476204,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-20": 0.010378726798842997,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-24": 0.0007318172974248305,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-26": -0.04462739639456015,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-10-29": 0.025725820024649182,
+        "SoCal_Bight:SoCal_SmallBoat:2011-01-08": 0.005300764129287039
+      },
+      "per_deployment_raw_f1": {
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-13": 0.5146539381557403,
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-14": 0.16486772486772486,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-03": 0.19515039077607738,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-08": 0.3760997812917167,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24": 0.34066909760747516,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-27": 0.4287785721007075,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-01": 0.39629662739675237,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-11": 0.3093939424465145,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-04-06": 0.0858776720650621,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-06-30": 0.46631995422318007,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-07-13": 0.3844797716407886,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-19": 0.5804761904761906,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-20": 0.31325382657508966,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-24": 0.49734942476877964,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-26": 0.6184140763773325,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-10-29": 0.4479049975687911,
+        "SoCal_Bight:SoCal_SmallBoat:2011-01-08": 0.1897827903091061
+      },
+      "per_deployment_m3_f1": {
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-13": 0.5256381703434913,
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-14": 0.18327485380116956,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-03": 0.20572541110397186,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-08": 0.42442799441345985,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24": 0.35391499370772816,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-27": 0.41033677979551286,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-01": 0.3971816201227966,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-11": 0.28331591177438153,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-04-06": 0.40020740544510386,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-06-30": 0.41379910970554246,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-07-13": 0.5225465403712813,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-19": 0.6016666666666668,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-20": 0.32363255337393265,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-24": 0.49808124206620447,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-26": 0.5737866799827723,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-10-29": 0.4736308175934403,
+        "SoCal_Bight:SoCal_SmallBoat:2011-01-08": 0.19508355443839315
+      }
+    },
+    "all_windows_legacy_rule": {
+      "n_windows_total": 246,
+      "n_active_windows": 229,
+      "n_no_annotated_windows": 17,
+      "n_active_deployments": 17,
+      "frontends": {
+        "raw": {
+          "deployment_macro_f1": 0.41520692906640777,
+          "window_macro_f1": 0.42439948393917154,
+          "micro_f1": 0.43842105263157893,
+          "micro_precision": 0.7698706099815157,
+          "micro_recall": 0.30647534952170713,
+          "mean_coverage": 0.5790941250634818,
+          "mean_freq_rmse_hz": 202.18722225856445,
+          "active_fp_per_min": 13.048034934497817,
+          "zero_detection_active_windows": 11,
+          "no_annotated_windows_n": 17,
+          "no_annotated_total_fa": 15,
+          "no_annotated_fa_per_min": 5.294117647058823,
+          "total_fragmented_gt": 434
+        },
+        "M0_bandpass": {
+          "deployment_macro_f1": 0.42779724638737004,
+          "window_macro_f1": 0.4353847527021814,
+          "micro_f1": 0.4470216130732736,
+          "micro_precision": 0.7881040892193308,
+          "micro_recall": 0.31199411331861665,
+          "mean_coverage": 0.5887478267111885,
+          "mean_freq_rmse_hz": 203.36159979410843,
+          "active_fp_per_min": 11.94759825327511,
+          "zero_detection_active_windows": 13,
+          "no_annotated_windows_n": 17,
+          "no_annotated_total_fa": 2,
+          "no_annotated_fa_per_min": 0.7058823529411764,
+          "total_fragmented_gt": 438
+        },
+        "M1p_wiener_target_only": {
+          "deployment_macro_f1": 0.4056680606660694,
+          "window_macro_f1": 0.4111980480023359,
+          "micro_f1": 0.4061081304168387,
+          "micro_precision": 0.8052373158756138,
+          "micro_recall": 0.271523178807947,
+          "mean_coverage": 0.5357455416489577,
+          "mean_freq_rmse_hz": 214.23488459090356,
+          "active_fp_per_min": 9.353711790393014,
+          "zero_detection_active_windows": 16,
+          "no_annotated_windows_n": 17,
+          "no_annotated_total_fa": 1,
+          "no_annotated_fa_per_min": 0.3529411764705882,
+          "total_fragmented_gt": 351
+        },
+        "M3_nmf_target_only": {
+          "deployment_macro_f1": 0.4542730594127982,
+          "window_macro_f1": 0.4588590696280336,
+          "micro_f1": 0.4716339869281046,
+          "micro_precision": 0.8148148148148148,
+          "micro_recall": 0.3318616629874908,
+          "mean_coverage": 0.5943383661505105,
+          "mean_freq_rmse_hz": 215.65205280684285,
+          "active_fp_per_min": 10.74235807860262,
+          "zero_detection_active_windows": 15,
+          "no_annotated_windows_n": 17,
+          "no_annotated_total_fa": 1,
+          "no_annotated_fa_per_min": 0.3529411764705882,
+          "total_fragmented_gt": 454
+        },
+        "M3_nmf_sens_clean15": {
+          "deployment_macro_f1": 0.42318390246429877,
+          "window_macro_f1": 0.42706013429550077,
+          "micro_f1": 0.43357958361316323,
+          "micro_precision": 0.8033847685415629,
+          "micro_recall": 0.2969094922737307,
+          "mean_coverage": 0.5607886139292444,
+          "mean_freq_rmse_hz": 197.97122604882432,
+          "active_fp_per_min": 10.34934497816594,
+          "zero_detection_active_windows": 17,
+          "no_annotated_windows_n": 17,
+          "no_annotated_total_fa": 2,
+          "no_annotated_fa_per_min": 0.7058823529411764,
+          "total_fragmented_gt": 368
+        },
+        "TF_ridge_mask": {
+          "deployment_macro_f1": 0.27361684776479833,
+          "window_macro_f1": 0.2865781683063303,
+          "micro_f1": 0.32130141190914674,
+          "micro_precision": 0.24110926847245256,
+          "micro_recall": 0.48142016188373804,
+          "mean_coverage": 0.7291536188719385,
+          "mean_freq_rmse_hz": 676.4031244968735,
+          "active_fp_per_min": 215.8165938864629,
+          "zero_detection_active_windows": 0,
+          "no_annotated_windows_n": 17,
+          "no_annotated_total_fa": 607,
+          "no_annotated_fa_per_min": 214.23529411764704,
+          "total_fragmented_gt": 2253
+        }
+      },
+      "paired_M3_minus_raw_deployment": {
+        "n_groups": 17,
+        "mean": 0.03906613034639052,
+        "median": 0.015863040087812474,
+        "ci95_lo": 0.00796743617677303,
+        "ci95_hi": 0.08451416959396915,
+        "wilcoxon_p": 0.044769287109375
+      },
+      "paired_M3_minus_Wiener_deployment": {
+        "n_groups": 17,
+        "mean": 0.048604998746728745,
+        "median": 0.028742279591168596,
+        "ci95_lo": 0.022341031739427,
+        "ci95_hi": 0.07719899747710067,
+        "wilcoxon_p": 0.004638671875
+      },
+      "paired_M3sens15_minus_raw_deployment": {
+        "n_groups": 17,
+        "mean": 0.007976973397891038,
+        "median": -0.00046270789699379145,
+        "ci95_lo": -0.028375166787337897,
+        "ci95_hi": 0.054999185134075874,
+        "wilcoxon_p": 0.8175811767578125
+      },
+      "loo_M3_minus_raw_range": [
+        0.020325599945879055,
+        0.043363529829093486
+      ],
+      "per_deployment_m3_minus_raw": {
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-13": 0.020656116325939444,
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-14": 0.0699334447229184,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-03": 0.015333786313066228,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-08": 0.04308928594767064,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24": 0.006746990729552649,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-27": -0.029692261376856988,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-01": 0.015863040087812474,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-11": -0.02901455838798145,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-04-06": 0.33891461675457396,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-06-30": 0.02232565956391641,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-07-13": 0.1162679668781672,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-19": 0.013474025974025916,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-20": 0.009091083398839628,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-24": 0.017211957740698947,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-26": -0.017496077520250064,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-10-29": 0.06161545063065016,
+        "SoCal_Bight:SoCal_SmallBoat:2011-01-08": -0.010196311894104776
+      },
+      "per_deployment_raw_f1": {
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-13": 0.5394359796000864,
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-14": 0.16486772486772486,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-03": 0.2254180798173607,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-08": 0.44117093657180384,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24": 0.3882459421568483,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-27": 0.5114288221602898,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-01": 0.42275556897197303,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-11": 0.39138852886733044,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-04-06": 0.1037882759971714,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-06-30": 0.5117084512245803,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-07-13": 0.42453482017041333,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-19": 0.6052380952380954,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-20": 0.4026068567473764,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-24": 0.5733862911282266,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-26": 0.6419060218562638,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-10-29": 0.48313531019866623,
+        "SoCal_Bight:SoCal_SmallBoat:2011-01-08": 0.22750208855472015
+      },
+      "per_deployment_m3_f1": {
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-13": 0.5600920959260258,
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-14": 0.23480116959064326,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-03": 0.24075186613042693,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-08": 0.4842602225194745,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24": 0.39499293288640097,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-27": 0.48173656078343285,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-01": 0.4386186090597855,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-11": 0.362373970479349,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-04-06": 0.44270289275174535,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-06-30": 0.5340341107884967,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-07-13": 0.5408027870485805,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-19": 0.6187121212121213,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-20": 0.411697940146216,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-24": 0.5905982488689255,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-26": 0.6244099443360137,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-10-29": 0.5447507608293164,
+        "SoCal_Bight:SoCal_SmallBoat:2011-01-08": 0.21730577666061537
+      }
+    },
+    "strictly_new_windows_strict": {
+      "n_windows_total": 226,
+      "n_active_windows": 210,
+      "n_no_annotated_windows": 16,
+      "n_active_deployments": 17,
+      "frontends": {
+        "raw": {
+          "deployment_macro_f1": 0.36669428853136327,
+          "window_macro_f1": 0.3675639172415368,
+          "micro_f1": 0.3785662563359884,
+          "micro_precision": 0.6654786150712831,
+          "micro_recall": 0.26452135195304594,
+          "mean_coverage": 0.6063048382700075,
+          "mean_freq_rmse_hz": 205.12460371475757,
+          "active_fp_per_min": 18.771428571428572,
+          "zero_detection_active_windows": 11,
+          "no_annotated_windows_n": 16,
+          "no_annotated_total_fa": 15,
+          "no_annotated_fa_per_min": 5.625,
+          "total_fragmented_gt": 165
+        },
+        "M0_bandpass": {
+          "deployment_macro_f1": 0.3795295352660095,
+          "window_macro_f1": 0.3791784722666971,
+          "micro_f1": 0.3860107386446089,
+          "micro_precision": 0.6820512820512821,
+          "micro_recall": 0.26917628010524186,
+          "mean_coverage": 0.6180543424642271,
+          "mean_freq_rmse_hz": 206.4236796888496,
+          "active_fp_per_min": 17.714285714285715,
+          "zero_detection_active_windows": 13,
+          "no_annotated_windows_n": 16,
+          "no_annotated_total_fa": 2,
+          "no_annotated_fa_per_min": 0.75,
+          "total_fragmented_gt": 172
+        },
+        "M1p_wiener_target_only": {
+          "deployment_macro_f1": 0.3359133424909497,
+          "window_macro_f1": 0.33893900513325814,
+          "micro_f1": 0.3350975351580221,
+          "micro_precision": 0.6626794258373205,
+          "micro_recall": 0.2242461040275248,
+          "mean_coverage": 0.5678076472757989,
+          "mean_freq_rmse_hz": 223.2850150079531,
+          "active_fp_per_min": 16.114285714285714,
+          "zero_detection_active_windows": 16,
+          "no_annotated_windows_n": 16,
+          "no_annotated_total_fa": 1,
+          "no_annotated_fa_per_min": 0.375,
+          "total_fragmented_gt": 116
+        },
+        "M3_nmf_target_only": {
+          "deployment_macro_f1": 0.39882742018805745,
+          "window_macro_f1": 0.3989020264977022,
+          "micro_f1": 0.41464821222606685,
+          "micro_precision": 0.7208020050125313,
+          "micro_recall": 0.2910342036025096,
+          "mean_coverage": 0.6176367065614012,
+          "mean_freq_rmse_hz": 212.29867360428776,
+          "active_fp_per_min": 15.914285714285715,
+          "zero_detection_active_windows": 15,
+          "no_annotated_windows_n": 16,
+          "no_annotated_total_fa": 1,
+          "no_annotated_fa_per_min": 0.375,
+          "total_fragmented_gt": 169
+        },
+        "M3_nmf_sens_clean15": {
+          "deployment_macro_f1": 0.3569269570698889,
+          "window_macro_f1": 0.3537378110872327,
+          "micro_f1": 0.36350148367952523,
+          "micro_precision": 0.6809338521400778,
+          "micro_recall": 0.24792552114956487,
+          "mean_coverage": 0.586966076079042,
+          "mean_freq_rmse_hz": 209.3457972519508,
+          "active_fp_per_min": 16.4,
+          "zero_detection_active_windows": 17,
+          "no_annotated_windows_n": 16,
+          "no_annotated_total_fa": 2,
+          "no_annotated_fa_per_min": 0.75,
+          "total_fragmented_gt": 97
+        },
+        "TF_ridge_mask": {
+          "deployment_macro_f1": 0.23639419231738396,
+          "window_macro_f1": 0.2485533540231832,
+          "micro_f1": 0.27751582917957696,
+          "micro_precision": 0.20797576981322563,
+          "micro_recall": 0.4169196518923295,
+          "mean_coverage": 0.7683987348544089,
+          "mean_freq_rmse_hz": 710.7551240673263,
+          "active_fp_per_min": 224.14285714285714,
+          "zero_detection_active_windows": 0,
+          "no_annotated_windows_n": 16,
+          "no_annotated_total_fa": 579,
+          "no_annotated_fa_per_min": 217.125,
+          "total_fragmented_gt": 1557
+        }
+      },
+      "paired_M3_minus_raw_deployment": {
+        "n_groups": 17,
+        "mean": 0.03213313165669418,
+        "median": 0.018407128933444705,
+        "ci95_lo": 0.0004472957389399788,
+        "ci95_hi": 0.07562915804313229,
+        "wilcoxon_p": 0.120208740234375
+      },
+      "paired_M3_minus_Wiener_deployment": {
+        "n_groups": 17,
+        "mean": 0.06291407769710773,
+        "median": 0.044955275515175086,
+        "ci95_lo": 0.033242232466406625,
+        "ci95_hi": 0.09554690339472248,
+        "wilcoxon_p": 0.0005035400390625
+      },
+      "paired_M3sens15_minus_raw_deployment": {
+        "n_groups": 17,
+        "mean": -0.009767331461474316,
+        "median": -0.027752009894867036,
+        "ci95_lo": -0.04155799717493611,
+        "ci95_hi": 0.0355839338844296,
+        "wilcoxon_p": 0.050537109375
+      },
+      "loo_M3_minus_raw_range": [
+        0.014495844048984956,
+        0.037258131929383015
+      ],
+      "per_deployment_m3_minus_raw": {
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-13": 0.025278813754611995,
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-14": 0.018407128933444705,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-03": 0.03027530562429301,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-08": 0.04832821312174318,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24": 0.007679054720972911,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-27": -0.01844179230519466,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-01": 0.022678152887414704,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-11": -0.02607803067213299,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-04-06": 0.3143297333800418,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-06-30": -0.04739206567365678,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-07-13": 0.13843167540103046,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-19": 0.03125,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-20": 0.010378726798842997,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-24": 0.004417804417804316,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-26": -0.04986687270632717,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-10-29": 0.031286626351625546,
+        "SoCal_Bight:SoCal_SmallBoat:2011-01-08": 0.005300764129287039
+      },
+      "per_deployment_raw_f1": {
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-13": 0.47725014341418187,
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-14": 0.16486772486772486,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-03": 0.17132590270011624,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-08": 0.3760997812917167,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24": 0.3596191513780138,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-27": 0.4287785721007075,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-01": 0.3836367609569109,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-11": 0.3093939424465145,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-04-06": 0.0858776720650621,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-06-30": 0.4280153410337742,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-07-13": 0.3938664129342095,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-19": 0.6125,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-20": 0.31325382657508966,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-24": 0.48436285936285944,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-26": 0.6029519149322057,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-10-29": 0.45222010866498175,
+        "SoCal_Bight:SoCal_SmallBoat:2011-01-08": 0.1897827903091061
+      },
+      "per_deployment_m3_f1": {
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-13": 0.5025289571687939,
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-14": 0.18327485380116956,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-03": 0.20160120832440925,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-08": 0.42442799441345985,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24": 0.3672982060989867,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-27": 0.41033677979551286,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-01": 0.4063149138443256,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-11": 0.28331591177438153,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-04-06": 0.40020740544510386,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-06-30": 0.3806232753601174,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-07-13": 0.53229808833524,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-19": 0.64375,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-20": 0.32363255337393265,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-24": 0.48878066378066376,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-26": 0.5530850422258785,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-10-29": 0.4835067350166073,
+        "SoCal_Bight:SoCal_SmallBoat:2011-01-08": 0.19508355443839315
+      }
+    },
+    "strictly_new_windows_legacy_rule": {
+      "n_windows_total": 226,
+      "n_active_windows": 210,
+      "n_no_annotated_windows": 16,
+      "n_active_deployments": 17,
+      "frontends": {
+        "raw": {
+          "deployment_macro_f1": 0.4108099392609277,
+          "window_macro_f1": 0.41734544393037065,
+          "micro_f1": 0.4353367125271542,
+          "micro_precision": 0.765274949083503,
+          "micro_recall": 0.30418943533697634,
+          "mean_coverage": 0.5689595901240014,
+          "mean_freq_rmse_hz": 202.13810700985061,
+          "active_fp_per_min": 13.17142857142857,
+          "zero_detection_active_windows": 11,
+          "no_annotated_windows_n": 16,
+          "no_annotated_total_fa": 15,
+          "no_annotated_fa_per_min": 5.625,
+          "total_fragmented_gt": 394
+        },
+        "M0_bandpass": {
+          "deployment_macro_f1": 0.4237350900714808,
+          "window_macro_f1": 0.4290797526060199,
+          "micro_f1": 0.44434769989841827,
+          "micro_precision": 0.7851282051282051,
+          "micro_recall": 0.30985630439182354,
+          "mean_coverage": 0.579260556596907,
+          "mean_freq_rmse_hz": 203.3865971894423,
+          "active_fp_per_min": 11.971428571428572,
+          "zero_detection_active_windows": 13,
+          "no_annotated_windows_n": 16,
+          "no_annotated_total_fa": 2,
+          "no_annotated_fa_per_min": 0.75,
+          "total_fragmented_gt": 398
+        },
+        "M1p_wiener_target_only": {
+          "deployment_macro_f1": 0.403053274242938,
+          "window_macro_f1": 0.4073555906310282,
+          "micro_f1": 0.40586723121125057,
+          "micro_precision": 0.8026315789473685,
+          "micro_recall": 0.2716049382716049,
+          "mean_coverage": 0.523949100248789,
+          "mean_freq_rmse_hz": 213.88425951481904,
+          "active_fp_per_min": 9.428571428571429,
+          "zero_detection_active_windows": 16,
+          "no_annotated_windows_n": 16,
+          "no_annotated_total_fa": 1,
+          "no_annotated_fa_per_min": 0.375,
+          "total_fragmented_gt": 320
+        },
+        "M3_nmf_target_only": {
+          "deployment_macro_f1": 0.4554523853672121,
+          "window_macro_f1": 0.45609154565852794,
+          "micro_f1": 0.472318339100346,
+          "micro_precision": 0.8210526315789474,
+          "micro_recall": 0.331511839708561,
+          "mean_coverage": 0.5843653850487964,
+          "mean_freq_rmse_hz": 217.83270476328528,
+          "active_fp_per_min": 10.2,
+          "zero_detection_active_windows": 15,
+          "no_annotated_windows_n": 16,
+          "no_annotated_total_fa": 1,
+          "no_annotated_fa_per_min": 0.375,
+          "total_fragmented_gt": 410
+        },
+        "M3_nmf_sens_clean15": {
+          "deployment_macro_f1": 0.4211852785460947,
+          "window_macro_f1": 0.42154602896564186,
+          "micro_f1": 0.43145400593471817,
+          "micro_precision": 0.8082267926625903,
+          "micro_recall": 0.29427241449099373,
+          "mean_coverage": 0.5492928445201735,
+          "mean_freq_rmse_hz": 199.85752101208084,
+          "active_fp_per_min": 9.857142857142858,
+          "zero_detection_active_windows": 17,
+          "no_annotated_windows_n": 16,
+          "no_annotated_total_fa": 2,
+          "no_annotated_fa_per_min": 0.75,
+          "total_fragmented_gt": 332
+        },
+        "TF_ridge_mask": {
+          "deployment_macro_f1": 0.2679654894355366,
+          "window_macro_f1": 0.2815921271328528,
+          "micro_f1": 0.317122457227536,
+          "micro_precision": 0.23765774861181221,
+          "micro_recall": 0.4764217769682251,
+          "mean_coverage": 0.7230234874953833,
+          "mean_freq_rmse_hz": 679.2573844409209,
+          "active_fp_per_min": 215.74285714285713,
+          "zero_detection_active_windows": 0,
+          "no_annotated_windows_n": 16,
+          "no_annotated_total_fa": 579,
+          "no_annotated_fa_per_min": 217.125,
+          "total_fragmented_gt": 2027
+        }
+      },
+      "paired_M3_minus_raw_deployment": {
+        "n_groups": 17,
+        "mean": 0.04464244610628439,
+        "median": 0.02887691794664482,
+        "ci95_lo": 0.013285713270943168,
+        "ci95_hi": 0.09049331724054893,
+        "wilcoxon_p": 0.0128631591796875
+      },
+      "paired_M3_minus_Wiener_deployment": {
+        "n_groups": 17,
+        "mean": 0.05239911112427407,
+        "median": 0.03740757213976298,
+        "ci95_lo": 0.023571002473362485,
+        "ci95_hi": 0.08408587756345161,
+        "wilcoxon_p": 0.004638671875
+      },
+      "paired_M3sens15_minus_raw_deployment": {
+        "n_groups": 17,
+        "mean": 0.010375339285167009,
+        "median": 0.00134012996931826,
+        "ci95_lo": -0.026156671538758863,
+        "ci95_hi": 0.05732764455555661,
+        "wilcoxon_p": 1.0
+      },
+      "loo_M3_minus_raw_range": [
+        0.026250435440766294,
+        0.04928836532398073
+      ],
+      "per_deployment_m3_minus_raw": {
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-13": 0.029898359388529694,
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-14": 0.0699334447229184,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-03": 0.03622376310575759,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-08": 0.04308928594767064,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24": -0.0019195711884971156,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-27": -0.029692261376856988,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-01": 0.02887691794664482,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-11": -0.02901455838798145,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-04-06": 0.33891461675457396,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-06-30": 0.056132161152777194,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-07-13": 0.11421078445400223,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-19": 0.02160443722943728,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-20": 0.009091083398839628,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-24": 0.02108447108447098,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-26": -0.015167540650653621,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-10-29": 0.07585250211930622,
+        "SoCal_Bight:SoCal_SmallBoat:2011-01-08": -0.010196311894104776
+      },
+      "per_deployment_raw_f1": {
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-13": 0.49828004592023434,
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-14": 0.16486772486772486,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-03": 0.19990125474246118,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-08": 0.44117093657180384,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24": 0.4115211636136937,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-27": 0.5114288221602898,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-01": 0.41538749084717574,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-11": 0.39138852886733044,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-04-06": 0.1037882759971714,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-06-30": 0.46320595686955135,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-07-13": 0.43837202241157036,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-19": 0.6434523809523809,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-20": 0.4026068567473764,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-24": 0.5676961926961929,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-26": 0.6280800771121812,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-10-29": 0.4751191485039123,
+        "SoCal_Bight:SoCal_SmallBoat:2011-01-08": 0.22750208855472015
+      },
+      "per_deployment_m3_f1": {
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-13": 0.528178405308764,
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-14": 0.23480116959064326,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-03": 0.23612501784821877,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-08": 0.4842602225194745,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24": 0.40960159242519656,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-27": 0.48173656078343285,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-01": 0.44426440879382056,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-11": 0.362373970479349,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-04-06": 0.44270289275174535,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-06-30": 0.5193381180223285,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-07-13": 0.5525828068655726,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-19": 0.6650568181818182,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-20": 0.411697940146216,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-24": 0.5887806637806638,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-26": 0.6129125364615275,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-10-29": 0.5509716506232185,
+        "SoCal_Bight:SoCal_SmallBoat:2011-01-08": 0.21730577666061537
+      }
+    },
+    "legacy_overlapping_windows_strict": {
+      "n_windows_total": 20,
+      "n_active_windows": 19,
+      "n_no_annotated_windows": 1,
+      "n_active_deployments": 10,
+      "frontends": {
+        "raw": {
+          "deployment_macro_f1": 0.4625212655233003,
+          "window_macro_f1": 0.471075016340316,
+          "micro_f1": 0.42589928057553955,
+          "micro_precision": 0.74,
+          "micro_recall": 0.298989898989899,
+          "mean_coverage": 0.7081739709249114,
+          "mean_freq_rmse_hz": 219.77119843399663,
+          "active_fp_per_min": 16.42105263157895,
+          "zero_detection_active_windows": 0,
+          "no_annotated_windows_n": 1,
+          "no_annotated_total_fa": 0,
+          "no_annotated_fa_per_min": 0.0,
+          "total_fragmented_gt": 21
+        },
+        "M0_bandpass": {
+          "deployment_macro_f1": 0.4653593817504114,
+          "window_macro_f1": 0.4740625071056962,
+          "micro_f1": 0.430416068866571,
+          "micro_precision": 0.7425742574257426,
+          "micro_recall": 0.30303030303030304,
+          "mean_coverage": 0.7102034858068439,
+          "mean_freq_rmse_hz": 220.10838926118106,
+          "active_fp_per_min": 16.42105263157895,
+          "zero_detection_active_windows": 0,
+          "no_annotated_windows_n": 1,
+          "no_annotated_total_fa": 0,
+          "no_annotated_fa_per_min": 0.0,
+          "total_fragmented_gt": 23
+        },
+        "M1p_wiener_target_only": {
+          "deployment_macro_f1": 0.42096377136485785,
+          "window_macro_f1": 0.41541892830649857,
+          "micro_f1": 0.35060975609756095,
+          "micro_precision": 0.7142857142857143,
+          "micro_recall": 0.23232323232323232,
+          "mean_coverage": 0.7144745645935183,
+          "mean_freq_rmse_hz": 199.91461231749267,
+          "active_fp_per_min": 14.526315789473685,
+          "zero_detection_active_windows": 0,
+          "no_annotated_windows_n": 1,
+          "no_annotated_total_fa": 0,
+          "no_annotated_fa_per_min": 0.0,
+          "total_fragmented_gt": 15
+        },
+        "M3_nmf_target_only": {
+          "deployment_macro_f1": 0.44788167213287267,
+          "window_macro_f1": 0.44857109652430543,
+          "micro_f1": 0.4117647058823529,
+          "micro_precision": 0.6712328767123288,
+          "micro_recall": 0.296969696969697,
+          "mean_coverage": 0.7276520714682849,
+          "mean_freq_rmse_hz": 222.21374767431894,
+          "active_fp_per_min": 22.736842105263158,
+          "zero_detection_active_windows": 0,
+          "no_annotated_windows_n": 1,
+          "no_annotated_total_fa": 0,
+          "no_annotated_fa_per_min": 0.0,
+          "total_fragmented_gt": 23
+        },
+        "M3_nmf_sens_clean15": {
+          "deployment_macro_f1": 0.43616491583129074,
+          "window_macro_f1": 0.4362376688384296,
+          "micro_f1": 0.39148936170212767,
+          "micro_precision": 0.6571428571428571,
+          "micro_recall": 0.2787878787878788,
+          "mean_coverage": 0.7312037209965903,
+          "mean_freq_rmse_hz": 199.32344445688895,
+          "active_fp_per_min": 22.736842105263158,
+          "zero_detection_active_windows": 0,
+          "no_annotated_windows_n": 1,
+          "no_annotated_total_fa": 0,
+          "no_annotated_fa_per_min": 0.0,
+          "total_fragmented_gt": 15
+        },
+        "TF_ridge_mask": {
+          "deployment_macro_f1": 0.2959262336322845,
+          "window_macro_f1": 0.29472021541766014,
+          "micro_f1": 0.3116343490304709,
+          "micro_precision": 0.23709167544783982,
+          "micro_recall": 0.45454545454545453,
+          "mean_coverage": 0.8507577433907819,
+          "mean_freq_rmse_hz": 674.0238327796836,
+          "active_fp_per_min": 228.63157894736844,
+          "zero_detection_active_windows": 0,
+          "no_annotated_windows_n": 1,
+          "no_annotated_total_fa": 28,
+          "no_annotated_fa_per_min": 168.0,
+          "total_fragmented_gt": 175
+        }
+      },
+      "paired_M3_minus_raw_deployment": {
+        "n_groups": 10,
+        "mean": -0.014639593390427506,
+        "median": -0.020215862236235727,
+        "ci95_lo": -0.05546711493457554,
+        "ci95_hi": 0.03085587284273267,
+        "wilcoxon_p": 0.431640625
+      },
+      "paired_M3_minus_Wiener_deployment": {
+        "n_groups": 10,
+        "mean": 0.02691790076801487,
+        "median": 0.028188617106075287,
+        "ci95_lo": -0.026006927830914073,
+        "ci95_hi": 0.08467683178736397,
+        "wilcoxon_p": 0.65234375
+      },
+      "paired_M3sens15_minus_raw_deployment": {
+        "n_groups": 10,
+        "mean": -0.02635634969200946,
+        "median": -0.023532715362237305,
+        "ci95_lo": -0.07860138240983845,
+        "ci95_hi": 0.0248200263160663,
+        "wilcoxon_p": 0.42578125
+      },
+      "loo_M3_minus_raw_range": [
+        -0.031242060288880807,
+        -0.004257236202607438
+      ],
+      "per_deployment_m3_minus_raw": {
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-13": -0.05334138486312401,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-03": -0.06822612085769977,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24": 0.07448115127233312,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-01": -0.10808080808080811,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-06-30": -0.0704715704715706,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-07-13": 0.13478260869565223,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-19": -0.01904761904761909,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-24": -0.021384105424852362,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-26": -0.015810276679841917,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-10-29": 0.0007021915532554601
+      },
+      "per_deployment_raw_f1": {
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-13": 0.6829710144927537,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-03": 0.290448343079922,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24": 0.13221850613154962,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-01": 0.45959595959595956,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-06-30": 0.6003861003861004,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-07-13": 0.3,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-19": 0.45238095238095244,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-24": 0.575268817204301,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-26": 0.7034559643255296,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-10-29": 0.4284869976359338
+      },
+      "per_deployment_m3_f1": {
+        "Mid_Atlantic:AMAPPS_TowedArray:2011-07-13": 0.6296296296296297,
+        "Palmyra_Atoll:Palmyra_TowedArray:2006-08-03": 0.22222222222222224,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24": 0.20669965740388274,
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-10-01": 0.35151515151515145,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-06-30": 0.5299145299145298,
+        "SoCal_Bight:CalCOFI_TowedArray:2007-07-13": 0.4347826086956522,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-19": 0.43333333333333335,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-24": 0.5538847117794486,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-08-26": 0.6876456876456877,
+        "SoCal_Bight:CalCOFI_TowedArray:2008-10-29": 0.42918918918918925
+      }
+    },
+    "by_region_strict": {
+      "Mid_Atlantic": {
+        "n_windows_total": 24,
+        "n_active_windows": 21,
+        "n_no_annotated_windows": 3,
+        "n_active_deployments": 2,
+        "frontends": {
+          "raw": {
+            "deployment_macro_f1": 0.3397608315117326,
+            "window_macro_f1": 0.3480890746852568,
+            "micro_f1": 0.4818481848184818,
+            "micro_precision": 0.6666666666666666,
+            "micro_recall": 0.3772609819121447,
+            "mean_coverage": 0.5851764239685977,
+            "mean_freq_rmse_hz": 204.488187980149,
+            "active_fp_per_min": 20.857142857142858,
+            "zero_detection_active_windows": 1,
+            "no_annotated_windows_n": 3,
+            "no_annotated_total_fa": 15,
+            "no_annotated_fa_per_min": 30.0,
+            "total_fragmented_gt": 19
+          },
+          "M0_bandpass": {
+            "deployment_macro_f1": 0.4069757895724885,
+            "window_macro_f1": 0.41333424648938033,
+            "micro_f1": 0.5324232081911263,
+            "micro_precision": 0.7839195979899497,
+            "micro_recall": 0.40310077519379844,
+            "mean_coverage": 0.6310069510667278,
+            "mean_freq_rmse_hz": 253.11332317317118,
+            "active_fp_per_min": 12.285714285714286,
+            "zero_detection_active_windows": 1,
+            "no_annotated_windows_n": 3,
+            "no_annotated_total_fa": 2,
+            "no_annotated_fa_per_min": 4.0,
+            "total_fragmented_gt": 23
+          },
+          "M1p_wiener_target_only": {
+            "deployment_macro_f1": 0.3252031309305545,
+            "window_macro_f1": 0.33098492910724037,
+            "micro_f1": 0.3825136612021858,
+            "micro_precision": 0.6481481481481481,
+            "micro_recall": 0.2713178294573643,
+            "mean_coverage": 0.5449275152339872,
+            "mean_freq_rmse_hz": 250.77155244806968,
+            "active_fp_per_min": 16.285714285714285,
+            "zero_detection_active_windows": 2,
+            "no_annotated_windows_n": 3,
+            "no_annotated_total_fa": 1,
+            "no_annotated_fa_per_min": 2.0,
+            "total_fragmented_gt": 14
+          },
+          "M3_nmf_target_only": {
+            "deployment_macro_f1": 0.3544565120723304,
+            "window_macro_f1": 0.3626080196090524,
+            "micro_f1": 0.5200698080279232,
+            "micro_precision": 0.8010752688172043,
+            "micro_recall": 0.3850129198966408,
+            "mean_coverage": 0.5485518312100881,
+            "mean_freq_rmse_hz": 194.12807928729725,
+            "active_fp_per_min": 10.571428571428571,
+            "zero_detection_active_windows": 5,
+            "no_annotated_windows_n": 3,
+            "no_annotated_total_fa": 1,
+            "no_annotated_fa_per_min": 2.0,
+            "total_fragmented_gt": 21
+          },
+          "M3_nmf_sens_clean15": {
+            "deployment_macro_f1": 0.29714049639886964,
+            "window_macro_f1": 0.3047069193685735,
+            "micro_f1": 0.4232209737827715,
+            "micro_precision": 0.7687074829931972,
+            "micro_recall": 0.29198966408268734,
+            "mean_coverage": 0.5462252299289104,
+            "mean_freq_rmse_hz": 185.71724468584503,
+            "active_fp_per_min": 9.714285714285714,
+            "zero_detection_active_windows": 5,
+            "no_annotated_windows_n": 3,
+            "no_annotated_total_fa": 2,
+            "no_annotated_fa_per_min": 4.0,
+            "total_fragmented_gt": 10
+          },
+          "TF_ridge_mask": {
+            "deployment_macro_f1": 0.21793934114356378,
+            "window_macro_f1": 0.22283951285782735,
+            "micro_f1": 0.2768319763138416,
+            "micro_precision": 0.19398340248962656,
+            "micro_recall": 0.48320413436692505,
+            "mean_coverage": 0.7587950779247532,
+            "mean_freq_rmse_hz": 735.9574014248317,
+            "active_fp_per_min": 222.0,
+            "zero_detection_active_windows": 0,
+            "no_annotated_windows_n": 3,
+            "no_annotated_total_fa": 95,
+            "no_annotated_fa_per_min": 190.0,
+            "total_fragmented_gt": 144
+          }
+        },
+        "paired_M3_minus_raw_deployment": {
+          "n_groups": 2,
+          "mean": 0.014695680560597807,
+          "median": 0.014695680560597807,
+          "ci95_lo": 0.010984232187750909,
+          "ci95_hi": 0.018407128933444705,
+          "wilcoxon_p": null
+        },
+        "paired_M3_minus_Wiener_deployment": {
+          "n_groups": 2,
+          "mean": 0.029253381141775933,
+          "median": 0.029253381141775933,
+          "ci95_lo": -0.020510515418982272,
+          "ci95_hi": 0.07901727770253414,
+          "wilcoxon_p": null
+        },
+        "paired_M3sens15_minus_raw_deployment": {
+          "n_groups": 2,
+          "mean": -0.04262033511286299,
+          "median": -0.04262033511286299,
+          "ci95_lo": -0.058618559393088854,
+          "ci95_hi": -0.02662211083263713,
+          "wilcoxon_p": null
+        },
+        "loo_M3_minus_raw_range": [
+          0.010984232187750909,
+          0.018407128933444705
+        ],
+        "per_deployment_m3_minus_raw": {
+          "Mid_Atlantic:AMAPPS_TowedArray:2011-07-13": 0.010984232187750909,
+          "Mid_Atlantic:AMAPPS_TowedArray:2011-07-14": 0.018407128933444705
+        },
+        "per_deployment_raw_f1": {
+          "Mid_Atlantic:AMAPPS_TowedArray:2011-07-13": 0.5146539381557403,
+          "Mid_Atlantic:AMAPPS_TowedArray:2011-07-14": 0.16486772486772486
+        },
+        "per_deployment_m3_f1": {
+          "Mid_Atlantic:AMAPPS_TowedArray:2011-07-13": 0.5256381703434913,
+          "Mid_Atlantic:AMAPPS_TowedArray:2011-07-14": 0.18327485380116956
+        }
+      },
+      "Palmyra_Atoll": {
+        "n_windows_total": 109,
+        "n_active_windows": 108,
+        "n_no_annotated_windows": 1,
+        "n_active_deployments": 6,
+        "frontends": {
+          "raw": {
+            "deployment_macro_f1": 0.3410647352698739,
+            "window_macro_f1": 0.35814033500460374,
+            "micro_f1": 0.36989055170873353,
+            "micro_precision": 0.6987341772151898,
+            "micro_recall": 0.2515188335358445,
+            "mean_coverage": 0.6438521590315246,
+            "mean_freq_rmse_hz": 247.5247273747081,
+            "active_fp_per_min": 19.833333333333332,
+            "zero_detection_active_windows": 2,
+            "no_annotated_windows_n": 1,
+            "no_annotated_total_fa": 0,
+            "no_annotated_fa_per_min": 0.0,
+            "total_fragmented_gt": 102
+          },
+          "M0_bandpass": {
+            "deployment_macro_f1": 0.34692167662446044,
+            "window_macro_f1": 0.36478320498720146,
+            "micro_f1": 0.37424547283702214,
+            "micro_precision": 0.7087214225232854,
+            "micro_recall": 0.2542527339003645,
+            "mean_coverage": 0.6554480305097776,
+            "mean_freq_rmse_hz": 240.06129243658978,
+            "active_fp_per_min": 19.11111111111111,
+            "zero_detection_active_windows": 3,
+            "no_annotated_windows_n": 1,
+            "no_annotated_total_fa": 0,
+            "no_annotated_fa_per_min": 0.0,
+            "total_fragmented_gt": 102
+          },
+          "M1p_wiener_target_only": {
+            "deployment_macro_f1": 0.29329731284516686,
+            "window_macro_f1": 0.31273752895492457,
+            "micro_f1": 0.29931972789115646,
+            "micro_precision": 0.6570545829042225,
+            "micro_recall": 0.19380315917375457,
+            "mean_coverage": 0.5998815617196704,
+            "mean_freq_rmse_hz": 232.69369067344016,
+            "active_fp_per_min": 18.5,
+            "zero_detection_active_windows": 4,
+            "no_annotated_windows_n": 1,
+            "no_annotated_total_fa": 0,
+            "no_annotated_fa_per_min": 0.0,
+            "total_fragmented_gt": 62
+          },
+          "M3_nmf_target_only": {
+            "deployment_macro_f1": 0.34581711848630853,
+            "window_macro_f1": 0.3681073908323204,
+            "micro_f1": 0.3775441735629613,
+            "micro_precision": 0.7158608990670059,
+            "micro_recall": 0.25637910085054677,
+            "mean_coverage": 0.660327072970653,
+            "mean_freq_rmse_hz": 233.15317837147217,
+            "active_fp_per_min": 18.61111111111111,
+            "zero_detection_active_windows": 2,
+            "no_annotated_windows_n": 1,
+            "no_annotated_total_fa": 0,
+            "no_annotated_fa_per_min": 0.0,
+            "total_fragmented_gt": 94
+          },
+          "M3_nmf_sens_clean15": {
+            "deployment_macro_f1": 0.2927962366712093,
+            "window_macro_f1": 0.3121976540613058,
+            "micro_f1": 0.315668202764977,
+            "micro_precision": 0.6536259541984732,
+            "micro_recall": 0.2080801944106926,
+            "mean_coverage": 0.6032919017069531,
+            "mean_freq_rmse_hz": 223.71632088754447,
+            "active_fp_per_min": 20.166666666666668,
+            "zero_detection_active_windows": 3,
+            "no_annotated_windows_n": 1,
+            "no_annotated_total_fa": 0,
+            "no_annotated_fa_per_min": 0.0,
+            "total_fragmented_gt": 42
+          },
+          "TF_ridge_mask": {
+            "deployment_macro_f1": 0.3242260777646606,
+            "window_macro_f1": 0.31591258554137486,
+            "micro_f1": 0.3283919882313002,
+            "micro_precision": 0.26167718665464385,
+            "micro_recall": 0.4407654921020656,
+            "mean_coverage": 0.7851689996456287,
+            "mean_freq_rmse_hz": 786.3167494531101,
+            "active_fp_per_min": 227.44444444444446,
+            "zero_detection_active_windows": 0,
+            "no_annotated_windows_n": 1,
+            "no_annotated_total_fa": 37,
+            "no_annotated_fa_per_min": 222.0,
+            "total_fragmented_gt": 1071
+          }
+        },
+        "paired_M3_minus_raw_deployment": {
+          "n_groups": 6,
+          "mean": 0.004752383216434545,
+          "median": 0.005730006526969367,
+          "ci95_lo": -0.012929938816786094,
+          "ci95_hi": 0.02423306681560043,
+          "wilcoxon_p": 0.84375
+        },
+        "paired_M3_minus_Wiener_deployment": {
+          "n_groups": 6,
+          "mean": 0.05251980564114161,
+          "median": 0.0454361728604839,
+          "ci95_lo": 0.01746827548595528,
+          "ci95_hi": 0.0911849393225796,
+          "wilcoxon_p": 0.03125
+        },
+        "paired_M3sens15_minus_raw_deployment": {
+          "n_groups": 6,
+          "mean": -0.0482684985986647,
+          "median": -0.061455785960115805,
+          "ci95_lo": -0.07827381651710302,
+          "ci95_hi": -0.015866860373655773,
+          "wilcoxon_p": 0.15625
+        },
+        "loo_M3_minus_raw_range": [
+          -0.003962782764627182,
+          0.010918465994148053
+        ],
+        "per_deployment_m3_minus_raw": {
+          "Palmyra_Atoll:Palmyra_TowedArray:2006-08-03": 0.01057502032789448,
+          "Palmyra_Atoll:Palmyra_TowedArray:2006-08-08": 0.04832821312174318,
+          "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24": 0.013245896100253007,
+          "Palmyra_Atoll:Palmyra_TowedArray:2007-09-27": -0.01844179230519466,
+          "Palmyra_Atoll:Palmyra_TowedArray:2007-10-01": 0.0008849927260442536,
+          "Palmyra_Atoll:Palmyra_TowedArray:2007-10-11": -0.02607803067213299
+        },
+        "per_deployment_raw_f1": {
+          "Palmyra_Atoll:Palmyra_TowedArray:2006-08-03": 0.19515039077607738,
+          "Palmyra_Atoll:Palmyra_TowedArray:2006-08-08": 0.3760997812917167,
+          "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24": 0.34066909760747516,
+          "Palmyra_Atoll:Palmyra_TowedArray:2007-09-27": 0.4287785721007075,
+          "Palmyra_Atoll:Palmyra_TowedArray:2007-10-01": 0.39629662739675237,
+          "Palmyra_Atoll:Palmyra_TowedArray:2007-10-11": 0.3093939424465145
+        },
+        "per_deployment_m3_f1": {
+          "Palmyra_Atoll:Palmyra_TowedArray:2006-08-03": 0.20572541110397186,
+          "Palmyra_Atoll:Palmyra_TowedArray:2006-08-08": 0.42442799441345985,
+          "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24": 0.35391499370772816,
+          "Palmyra_Atoll:Palmyra_TowedArray:2007-09-27": 0.41033677979551286,
+          "Palmyra_Atoll:Palmyra_TowedArray:2007-10-01": 0.3971816201227966,
+          "Palmyra_Atoll:Palmyra_TowedArray:2007-10-11": 0.28331591177438153
+        }
+      },
+      "SoCal_Bight": {
+        "n_windows_total": 113,
+        "n_active_windows": 100,
+        "n_no_annotated_windows": 13,
+        "n_active_deployments": 9,
+        "frontends": {
+          "raw": {
+            "deployment_macro_f1": 0.39820652266714673,
+            "window_macro_f1": 0.4014982118230114,
+            "micro_f1": 0.3822010329757648,
+            "micro_precision": 0.6328947368421053,
+            "micro_recall": 0.27376209447922595,
+            "mean_coverage": 0.5895458340552969,
+            "mean_freq_rmse_hz": 157.2043140727159,
+            "active_fp_per_min": 16.74,
+            "zero_detection_active_windows": 8,
+            "no_annotated_windows_n": 13,
+            "no_annotated_total_fa": 0,
+            "no_annotated_fa_per_min": 0.0,
+            "total_fragmented_gt": 65
+          },
+          "M0_bandpass": {
+            "deployment_macro_f1": 0.40272066540595275,
+            "window_macro_f1": 0.4055806149611987,
+            "micro_f1": 0.38513246342427837,
+            "micro_precision": 0.6308290155440415,
+            "micro_recall": 0.2771770062606716,
+            "mean_coverage": 0.5924574488036045,
+            "mean_freq_rmse_hz": 159.1485192717346,
+            "active_fp_per_min": 17.099999999999998,
+            "zero_detection_active_windows": 9,
+            "no_annotated_windows_n": 13,
+            "no_annotated_total_fa": 0,
+            "no_annotated_fa_per_min": 0.0,
+            "total_fragmented_gt": 70
+          },
+          "M1p_wiener_target_only": {
+            "deployment_macro_f1": 0.3774472250168312,
+            "window_macro_f1": 0.3834381407742379,
+            "micro_f1": 0.3907203907203908,
+            "micro_precision": 0.6857142857142857,
+            "micro_recall": 0.2731929425156517,
+            "mean_coverage": 0.5658393616955649,
+            "mean_freq_rmse_hz": 201.4198710411403,
+            "active_fp_per_min": 13.2,
+            "zero_detection_active_windows": 10,
+            "no_annotated_windows_n": 13,
+            "no_annotated_total_fa": 0,
+            "no_annotated_fa_per_min": 0.0,
+            "total_fragmented_gt": 55
+          },
+          "M3_nmf_target_only": {
+            "deployment_macro_f1": 0.4447149521825931,
+            "window_macro_f1": 0.4492190977679854,
+            "micro_f1": 0.454336147352264,
+            "micro_precision": 0.6972909305064782,
+            "micro_recall": 0.3369379624359704,
+            "mean_coverage": 0.6069418539954929,
+            "mean_freq_rmse_hz": 192.87420530688436,
+            "active_fp_per_min": 15.419999999999998,
+            "zero_detection_active_windows": 8,
+            "no_annotated_windows_n": 13,
+            "no_annotated_total_fa": 0,
+            "no_annotated_fa_per_min": 0.0,
+            "total_fragmented_gt": 77
+          },
+          "M3_nmf_sens_clean15": {
+            "deployment_macro_f1": 0.4170456793019912,
+            "window_macro_f1": 0.4245726409088797,
+            "micro_f1": 0.4395176973940101,
+            "micro_precision": 0.6941031941031941,
+            "micro_recall": 0.321570859419465,
+            "mean_coverage": 0.6052949146267599,
+            "mean_freq_rmse_hz": 194.3894296487606,
+            "active_fp_per_min": 14.94,
+            "zero_detection_active_windows": 9,
+            "no_annotated_windows_n": 13,
+            "no_annotated_total_fa": 0,
+            "no_annotated_fa_per_min": 0.0,
+            "total_fragmented_gt": 60
+          },
+          "TF_ridge_mask": {
+            "deployment_macro_f1": 0.1900066330437342,
+            "window_macro_f1": 0.18997699429321166,
+            "micro_f1": 0.21206161914126515,
+            "micro_precision": 0.14890678941311852,
+            "micro_recall": 0.3682413204325555,
+            "mean_coverage": 0.7679518284570299,
+            "mean_freq_rmse_hz": 611.1655356744589,
+            "active_fp_per_min": 221.88,
+            "zero_detection_active_windows": 0,
+            "no_annotated_windows_n": 13,
+            "no_annotated_total_fa": 475,
+            "no_annotated_fa_per_min": 219.23076923076925,
+            "total_fragmented_gt": 517
+          }
+        },
+        "paired_M3_minus_raw_deployment": {
+          "n_groups": 9,
+          "mean": 0.046508429515446335,
+          "median": 0.010378726798842997,
+          "ci95_lo": -0.012480592176870932,
+          "ci95_hi": 0.1281127384793038,
+          "wilcoxon_p": 0.30078125
+        },
+        "paired_M3_minus_Wiener_deployment": {
+          "n_groups": 9,
+          "mean": 0.06726772716576185,
+          "median": 0.040189609814767546,
+          "ci95_lo": 0.027375877572307483,
+          "ci95_hi": 0.11318791407126484,
+          "wilcoxon_p": 0.02734375
+        },
+        "paired_M3sens15_minus_raw_deployment": {
+          "n_groups": 9,
+          "mean": 0.018839156634844516,
+          "median": -0.01751722192762628,
+          "ci95_lo": -0.026943748884508727,
+          "ci95_hi": 0.09290080753642337,
+          "wilcoxon_p": 0.42578125
+        },
+        "loo_M3_minus_raw_range": [
+          0.013030766532371903,
+          0.058887088769581826
+        ],
+        "per_deployment_m3_minus_raw": {
+          "SoCal_Bight:CalCOFI_TowedArray:2007-04-06": 0.3143297333800418,
+          "SoCal_Bight:CalCOFI_TowedArray:2007-06-30": -0.05252084451763761,
+          "SoCal_Bight:CalCOFI_TowedArray:2007-07-13": 0.13806676873049273,
+          "SoCal_Bight:CalCOFI_TowedArray:2008-08-19": 0.021190476190476204,
+          "SoCal_Bight:CalCOFI_TowedArray:2008-08-20": 0.010378726798842997,
+          "SoCal_Bight:CalCOFI_TowedArray:2008-08-24": 0.0007318172974248305,
+          "SoCal_Bight:CalCOFI_TowedArray:2008-08-26": -0.04462739639456015,
+          "SoCal_Bight:CalCOFI_TowedArray:2008-10-29": 0.025725820024649182,
+          "SoCal_Bight:SoCal_SmallBoat:2011-01-08": 0.005300764129287039
+        },
+        "per_deployment_raw_f1": {
+          "SoCal_Bight:CalCOFI_TowedArray:2007-04-06": 0.0858776720650621,
+          "SoCal_Bight:CalCOFI_TowedArray:2007-06-30": 0.46631995422318007,
+          "SoCal_Bight:CalCOFI_TowedArray:2007-07-13": 0.3844797716407886,
+          "SoCal_Bight:CalCOFI_TowedArray:2008-08-19": 0.5804761904761906,
+          "SoCal_Bight:CalCOFI_TowedArray:2008-08-20": 0.31325382657508966,
+          "SoCal_Bight:CalCOFI_TowedArray:2008-08-24": 0.49734942476877964,
+          "SoCal_Bight:CalCOFI_TowedArray:2008-08-26": 0.6184140763773325,
+          "SoCal_Bight:CalCOFI_TowedArray:2008-10-29": 0.4479049975687911,
+          "SoCal_Bight:SoCal_SmallBoat:2011-01-08": 0.1897827903091061
+        },
+        "per_deployment_m3_f1": {
+          "SoCal_Bight:CalCOFI_TowedArray:2007-04-06": 0.40020740544510386,
+          "SoCal_Bight:CalCOFI_TowedArray:2007-06-30": 0.41379910970554246,
+          "SoCal_Bight:CalCOFI_TowedArray:2007-07-13": 0.5225465403712813,
+          "SoCal_Bight:CalCOFI_TowedArray:2008-08-19": 0.6016666666666668,
+          "SoCal_Bight:CalCOFI_TowedArray:2008-08-20": 0.32363255337393265,
+          "SoCal_Bight:CalCOFI_TowedArray:2008-08-24": 0.49808124206620447,
+          "SoCal_Bight:CalCOFI_TowedArray:2008-08-26": 0.5737866799827723,
+          "SoCal_Bight:CalCOFI_TowedArray:2008-10-29": 0.4736308175934403,
+          "SoCal_Bight:SoCal_SmallBoat:2011-01-08": 0.19508355443839315
+        }
+      }
+    }
+  },
+  "exp_b": {
+    "runtime_s": 159.23,
+    "n_directed_mixtures": 56,
+    "n_unique_clip_pairs": 28,
+    "n_parent_recordings": 10,
+    "matched_budget": {
+      "n_components": 12,
+      "train_seconds_per_species": 2.0,
+      "rms_normalized": true
+    },
+    "parent_recording_level_summary": {
+      "M1p_full_delta": {
+        "n_groups": 10,
+        "mean": -5.909160162681564,
+        "median": -6.2393405366219525,
+        "ci95_lo": -8.449144621932101,
+        "ci95_hi": -3.228153499644683,
+        "wilcoxon_p": 0.00390625
+      },
+      "M3_full_matched_delta": {
+        "n_groups": 10,
+        "mean": -0.3931850908284484,
+        "median": 0.15541657899708794,
+        "ci95_lo": -3.2669247920770847,
+        "ci95_hi": 2.451708255260441,
+        "wilcoxon_p": 1.0
+      },
+      "M3_min80bg_matched_delta": {
+        "n_groups": 10,
+        "mean": 0.1685881133000623,
+        "median": -0.5012241393491411,
+        "ci95_lo": -2.251027005720506,
+        "ci95_hi": 2.4324626713112565,
+        "wilcoxon_p": 1.0
+      },
+      "M3_edge80bg_matched_delta": {
+        "n_groups": 10,
+        "mean": 1.1358337121023447,
+        "median": 1.8619868773391266,
+        "ci95_lo": -0.8961770240903482,
+        "ci95_hi": 2.8348687367231036,
+        "wilcoxon_p": 0.232421875
+      }
+    },
+    "full_minus_min80bg_parent_level": {
+      "n_groups": 10,
+      "mean": -0.5617732041285107,
+      "median": -0.4862871301750634,
+      "ci95_lo": -4.791152625045233,
+      "ci95_hi": 3.3892071321063986,
+      "wilcoxon_p": 0.921875
+    },
+    "bg_only_species_clf_5fold_acc": {
+      "mean": 0.8652777777777778,
+      "per_fold": [
+        1.0,
+        0.9375,
+        1.0,
+        0.7222222222222222,
+        0.6666666666666666
+      ]
+    },
+    "counterfactual_clean_fm_bg_swap": {
+      "species_matched_bg": {
+        "M3_full_trained": -5.713611427762468,
+        "M3_bg_trained": -5.171536737537675
+      },
+      "species_swapped_bg": {
+        "M3_full_trained": -7.201164203160891,
+        "M3_bg_trained": -4.469824485186265
+      },
+      "random_bg": {
+        "M3_full_trained": -6.64298234144386,
+        "M3_bg_trained": -5.786327876024304
+      }
+    }
+  },
+  "exp_c1": {
+    "runtime_s": 25.39,
+    "cohorts": {
+      "SoCal_Tursiops_vs_Delphinus": {
+        "n_pairs_total": 26,
+        "participating_target_deployments": [
+          "SoCal_Bight:SCI_DippedHydrophone:2006-08-14",
+          "SoCal_Bight:SCI_DippedHydrophone:2006-08-19",
+          "SoCal_Bight:SoCal_SmallBoat:2011-01-08"
+        ],
+        "participating_interf_deployments": [
+          "SoCal_Bight:CalCOFI_TowedArray:2004-11-14",
+          "SoCal_Bight:CalCOFI_TowedArray:2006-04-06",
+          "SoCal_Bight:CalCOFI_TowedArray:2006-04-13",
+          "SoCal_Bight:CalCOFI_TowedArray:2007-06-30",
+          "SoCal_Bight:CalCOFI_TowedArray:2007-07-13",
+          "SoCal_Bight:CalCOFI_TowedArray:2008-08-19",
+          "SoCal_Bight:CalCOFI_TowedArray:2008-08-24",
+          "SoCal_Bight:CalCOFI_TowedArray:2008-10-29",
+          "SoCal_Bight:RP_FLIP_Array:2006-10-15",
+          "SoCal_Bight:SC03_TowedArray:2006-05-16",
+          "SoCal_Bight:SCI_DippedHydrophone:2006-08-14",
+          "SoCal_Bight:SCI_DippedHydrophone:2006-08-15",
+          "SoCal_Bight:SCI_DippedHydrophone:2006-08-16",
+          "SoCal_Bight:SCI_DippedHydrophone:2006-08-17"
+        ],
+        "all_pairs": {
+          "n": 26,
+          "mean_delta_sisdr_db": {
+            "unprocessed": 0.0,
+            "M0_bandpass": -11.014097975792861,
+            "M1_stationary_psd": -9.33749423615137,
+            "M1p_wiener_target_only": -8.522056299354713,
+            "M3_nmf_target_only": -0.7883799055927931,
+            "TF_ridge_mask": -24.229041835463907,
+            "M1p_wiener_two_class": -2.687230989673746,
+            "M3_nmf_two_class": -2.885547550595964,
+            "Oracle_IRM": 10.105782075925866
+          }
+        },
+        "cross_deployment_pairs_only": {
+          "n": 25,
+          "mean_delta_sisdr_db": {
+            "unprocessed": 0.0,
+            "M0_bandpass": -11.454446153017328,
+            "M1_stationary_psd": -8.39203861339825,
+            "M1p_wiener_target_only": -8.688936886976984,
+            "M3_nmf_target_only": -0.6677555996470979,
+            "TF_ridge_mask": -24.894668037882084,
+            "M1p_wiener_two_class": -2.7382148698997137,
+            "M3_nmf_two_class": -2.9874211572160014,
+            "Oracle_IRM": 10.160657140570734
+          }
+        },
+        "same_deployment_shared_date_pairs": {
+          "n": 1,
+          "mean_delta_sisdr_db": {
+            "unprocessed": 0.0,
+            "M0_bandpass": -0.005393545181213197,
+            "M1_stationary_psd": -32.97388480497934,
+            "M1p_wiener_target_only": -4.350041608797904,
+            "M3_nmf_target_only": -3.803987554235177,
+            "TF_ridge_mask": -7.588386775009478,
+            "M1p_wiener_two_class": -1.4126339840245656,
+            "M3_nmf_two_class": -0.33870738509503034,
+            "Oracle_IRM": 8.733905459804193
+          }
+        },
+        "by_target_qc_stratum": {
+          "CLEAN_HIGH_SNR_GE3DB": {
+            "n": 2,
+            "mean_delta_sisdr_db": {
+              "unprocessed": 0.0,
+              "M0_bandpass": 2.3147608881610795,
+              "M1_stationary_psd": -21.85611502239873,
+              "M1p_wiener_target_only": -2.469755446417495,
+              "M3_nmf_target_only": -1.9064274639190273,
+              "TF_ridge_mask": -4.949176410175286,
+              "M1p_wiener_two_class": -2.517836740614545,
+              "M3_nmf_two_class": -4.56411678035141,
+              "Oracle_IRM": 9.31704134383446
+            }
+          },
+          "STRESS_ECHOSOUNDER_ARTIFACT": {
+            "n": 11,
+            "mean_delta_sisdr_db": {
+              "unprocessed": 0.0,
+              "M0_bandpass": -0.9541911260092629,
+              "M1_stationary_psd": -20.316431939799408,
+              "M1p_wiener_target_only": -2.1994974318235565,
+              "M3_nmf_target_only": -1.7850947121248053,
+              "TF_ridge_mask": -14.646784281960755,
+              "M1p_wiener_two_class": -0.34080267153627575,
+              "M3_nmf_two_class": -0.40278681053115123,
+              "Oracle_IRM": 8.384266908689467
+            }
+          },
+          "STRESS_LOW_SNR_LT3DB": {
+            "n": 13,
+            "mean_delta_sisdr_db": {
+              "unprocessed": 0.0,
+              "M0_bandpass": -21.576920520064206,
+              "M1_stationary_psd": 1.878317787896568,
+              "M1p_wiener_target_only": -14.803037010794494,
+              "M3_nmf_target_only": 0.22700147813832985,
+              "TF_ridge_mask": -35.303239061549434,
+              "M1p_wiener_two_class": -4.698730989491483,
+              "M3_nmf_two_class": -4.7281036799192,
+              "Oracle_IRM": 11.683793483909191
+            }
+          }
+        }
+      },
+      "Palmyra_Tursiops_vs_Peponocephala": {
+        "n_pairs_total": 15,
+        "participating_target_deployments": [
+          "Palmyra_Atoll:Palmyra_TowedArray:2006-08-08",
+          "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24",
+          "Palmyra_Atoll:Palmyra_TowedArray:2007-10-12"
+        ],
+        "participating_interf_deployments": [
+          "Palmyra_Atoll:Palmyra_TowedArray:2006-08-03",
+          "Palmyra_Atoll:Palmyra_TowedArray:2006-10-20",
+          "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24",
+          "Palmyra_Atoll:Palmyra_TowedArray:2007-09-25",
+          "Palmyra_Atoll:Palmyra_TowedArray:2007-09-27",
+          "Palmyra_Atoll:Palmyra_TowedArray:2007-09-28",
+          "Palmyra_Atoll:Palmyra_TowedArray:2007-10-01",
+          "Palmyra_Atoll:Palmyra_TowedArray:2007-10-04"
+        ],
+        "all_pairs": {
+          "n": 15,
+          "mean_delta_sisdr_db": {
+            "unprocessed": 0.0,
+            "M0_bandpass": -7.325532440465554,
+            "M1_stationary_psd": -15.739642132385276,
+            "M1p_wiener_target_only": -7.621057248695356,
+            "M3_nmf_target_only": -7.778951888675289,
+            "TF_ridge_mask": -18.158011370125617,
+            "M1p_wiener_two_class": -7.223156611176307,
+            "M3_nmf_two_class": -8.28695891513979,
+            "Oracle_IRM": 8.041340138557143
+          }
+        },
+        "cross_deployment_pairs_only": {
+          "n": 14,
+          "mean_delta_sisdr_db": {
+            "unprocessed": 0.0,
+            "M0_bandpass": -7.809093779083992,
+            "M1_stationary_psd": -16.561255759683952,
+            "M1p_wiener_target_only": -8.178493525018142,
+            "M3_nmf_target_only": -8.311202313988542,
+            "TF_ridge_mask": -18.444026110204508,
+            "M1p_wiener_two_class": -7.727407710244608,
+            "M3_nmf_two_class": -8.701240307223681,
+            "Oracle_IRM": 8.172689469046743
+          }
+        },
+        "same_deployment_shared_date_pairs": {
+          "n": 1,
+          "mean_delta_sisdr_db": {
+            "unprocessed": 0.0,
+            "M0_bandpass": -0.5556736998074268,
+            "M1_stationary_psd": -4.237051350203788,
+            "M1p_wiener_target_only": 0.18305061982363796,
+            "M3_nmf_target_only": -0.32744593428973984,
+            "TF_ridge_mask": -14.153805009021164,
+            "M1p_wiener_two_class": -0.16364122422008232,
+            "M3_nmf_two_class": -2.4870194259653062,
+            "Oracle_IRM": 6.202449511702719
+          }
+        },
+        "by_target_qc_stratum": {
+          "CLEAN_HIGH_SNR_GE3DB": {
+            "n": 2,
+            "mean_delta_sisdr_db": {
+              "unprocessed": 0.0,
+              "M0_bandpass": -7.722980719971656,
+              "M1_stationary_psd": -9.03945997959781,
+              "M1p_wiener_target_only": -7.909291798088393,
+              "M3_nmf_target_only": -9.324076359780326,
+              "TF_ridge_mask": -13.082990743139502,
+              "M1p_wiener_two_class": -6.152635618290587,
+              "M3_nmf_two_class": -8.267266494317902,
+              "Oracle_IRM": 5.28273619738305
+            }
+          },
+          "STRESS_ECHOSOUNDER_ARTIFACT": {
+            "n": 6,
+            "mean_delta_sisdr_db": {
+              "unprocessed": 0.0,
+              "M0_bandpass": 1.7760291931646404,
+              "M1_stationary_psd": -17.440275463530444,
+              "M1p_wiener_target_only": -1.2253649856529274,
+              "M3_nmf_target_only": -0.42714290810150746,
+              "TF_ridge_mask": -8.937179707817078,
+              "M1p_wiener_two_class": -1.5557431989516048,
+              "M3_nmf_two_class": -1.3977691222811501,
+              "Oracle_IRM": 7.646538432473194
+            }
+          },
+          "STRESS_LOW_SNR_LT3DB": {
+            "n": 7,
+            "mean_delta_sisdr_db": {
+              "unprocessed": 0.0,
+              "M0_bandpass": -15.013314332289694,
+              "M1_stationary_psd": -16.196294177914414,
+              "M1p_wiener_target_only": -13.020726460047998,
+              "M3_nmf_target_only": -13.639038308851374,
+              "TF_ridge_mask": -27.511587259814686,
+              "M1p_wiener_two_class": -12.386802676764827,
+              "M3_nmf_two_class": -14.197605143539166,
+              "Oracle_IRM": 9.167914155535978
+            }
+          }
+        }
+      }
+    }
+  },
+  "exp_a": {
+    "runtime_s": 20.8,
+    "wdo_points": [
+      {
+        "regime": "low_disjoint_bands",
+        "psd_overlap": 1.1760873465921426e-06,
+        "wdo": 0.9999999996552457,
+        "M1p_delta": 12.16173820065075,
+        "M3_delta": 17.19127258938227
+      },
+      {
+        "regime": "low_disjoint_bands",
+        "psd_overlap": 1.8440516264786224e-06,
+        "wdo": 0.9999999996398472,
+        "M1p_delta": 9.284372757277374,
+        "M3_delta": 18.73953126516112
+      },
+      {
+        "regime": "low_disjoint_bands",
+        "psd_overlap": 1.618551264437288e-06,
+        "wdo": 0.9999999999680331,
+        "M1p_delta": 8.061859691259663,
+        "M3_delta": 18.86641131411754
+      },
+      {
+        "regime": "low_disjoint_bands",
+        "psd_overlap": 1.5427563510657692e-06,
+        "wdo": 0.9999999997126522,
+        "M1p_delta": 11.984098812329083,
+        "M3_delta": 18.818624816939327
+      },
+      {
+        "regime": "low_disjoint_bands",
+        "psd_overlap": 1.3982384130899502e-06,
+        "wdo": 0.9999999991596569,
+        "M1p_delta": 7.079912825526305,
+        "M3_delta": 10.842021093755992
+      },
+      {
+        "regime": "low_disjoint_bands",
+        "psd_overlap": 1.5350849310647711e-06,
+        "wdo": 0.9999999999754186,
+        "M1p_delta": 6.807868990275527,
+        "M3_delta": 10.410831119341186
+      },
+      {
+        "regime": "low_disjoint_bands",
+        "psd_overlap": 1.3768375778937595e-06,
+        "wdo": 0.9999999999154106,
+        "M1p_delta": 11.682848979845176,
+        "M3_delta": 18.72628047582606
+      },
+      {
+        "regime": "low_disjoint_bands",
+        "psd_overlap": 1.5229108892010484e-06,
+        "wdo": 0.9999999994955251,
+        "M1p_delta": 4.435201494809115,
+        "M3_delta": 10.479969476741932
+      },
+      {
+        "regime": "low_disjoint_bands",
+        "psd_overlap": 1.6889715947950837e-06,
+        "wdo": 0.9999999999695279,
+        "M1p_delta": 7.383117617163897,
+        "M3_delta": 18.975740362134466
+      },
+      {
+        "regime": "low_disjoint_bands",
+        "psd_overlap": 1.6977489261124837e-06,
+        "wdo": 0.9999999998631657,
+        "M1p_delta": 11.866200764864567,
+        "M3_delta": 16.73533095553947
+      },
+      {
+        "regime": "low_disjoint_bands",
+        "psd_overlap": 1.5528095849373807e-06,
+        "wdo": 0.9999999995165934,
+        "M1p_delta": 7.452443632317644,
+        "M3_delta": 14.24489442740793
+      },
+      {
+        "regime": "low_disjoint_bands",
+        "psd_overlap": 1.6266640479226748e-06,
+        "wdo": 0.9999999999706379,
+        "M1p_delta": 8.421127065898101,
+        "M3_delta": 18.4061238373816
+      },
+      {
+        "regime": "low_disjoint_bands",
+        "psd_overlap": 1.985329611098854e-06,
+        "wdo": 0.9999999998815916,
+        "M1p_delta": 10.32269477224569,
+        "M3_delta": 14.649175424220878
+      },
+      {
+        "regime": "low_disjoint_bands",
+        "psd_overlap": 1.862915052268989e-06,
+        "wdo": 0.9999999984786075,
+        "M1p_delta": 6.559121896527541,
+        "M3_delta": 8.38391278444346
+      },
+      {
+        "regime": "low_disjoint_bands",
+        "psd_overlap": 1.4399128950617869e-06,
+        "wdo": 0.9999999999762302,
+        "M1p_delta": 5.58740310908603,
+        "M3_delta": 7.647469343097344
+      },
+      {
+        "regime": "low_disjoint_bands",
+        "psd_overlap": 1.6686156986236816e-06,
+        "wdo": 0.9999999997956018,
+        "M1p_delta": 12.106358298666844,
+        "M3_delta": 19.067949390195544
+      },
+      {
+        "regime": "low_disjoint_bands",
+        "psd_overlap": 1.6543653233189006e-06,
+        "wdo": 0.9999999992919254,
+        "M1p_delta": 6.957079613577605,
+        "M3_delta": 8.142769173433443
+      },
+      {
+        "regime": "low_disjoint_bands",
+        "psd_overlap": 1.4079083004960076e-06,
+        "wdo": 0.9999999999755804,
+        "M1p_delta": 7.660306023341715,
+        "M3_delta": 16.17059938629285
+      },
+      {
+        "regime": "low_disjoint_bands",
+        "psd_overlap": 1.7085576367848498e-06,
+        "wdo": 0.9999999998524308,
+        "M1p_delta": 11.017999317920108,
+        "M3_delta": 16.15202865864129
+      },
+      {
+        "regime": "low_disjoint_bands",
+        "psd_overlap": 1.7284328910980231e-06,
+        "wdo": 0.9999999983990088,
+        "M1p_delta": 4.208004240727277,
+        "M3_delta": 6.511778091018843
+      },
+      {
+        "regime": "medium_partial_overlap",
+        "psd_overlap": 0.40678937867486104,
+        "wdo": 0.9897509165435113,
+        "M1p_delta": 3.857431331529133,
+        "M3_delta": 3.8139334924101953
+      },
+      {
+        "regime": "medium_partial_overlap",
+        "psd_overlap": 0.36415127343174036,
+        "wdo": 0.993413812219914,
+        "M1p_delta": 0.7220453743685177,
+        "M3_delta": 1.1287486989521087
+      },
+      {
+        "regime": "medium_partial_overlap",
+        "psd_overlap": 0.2425245515731516,
+        "wdo": 0.9999999987943541,
+        "M1p_delta": 4.411331323839234,
+        "M3_delta": 3.7805230365481997
+      },
+      {
+        "regime": "medium_partial_overlap",
+        "psd_overlap": 0.41898466810211066,
+        "wdo": 0.9781672030700881,
+        "M1p_delta": 4.163324393270759,
+        "M3_delta": 3.1534952603334876
+      },
+      {
+        "regime": "medium_partial_overlap",
+        "psd_overlap": 0.3749728367192663,
+        "wdo": 0.9473268910971485,
+        "M1p_delta": 3.383139258900821,
+        "M3_delta": 2.6207833839306347
+      },
+      {
+        "regime": "medium_partial_overlap",
+        "psd_overlap": 0.3107243732037824,
+        "wdo": 0.9999999979665841,
+        "M1p_delta": 3.5104482662957452,
+        "M3_delta": 3.8776156977865734
+      },
+      {
+        "regime": "medium_partial_overlap",
+        "psd_overlap": 0.3985210773165051,
+        "wdo": 0.9937441473983522,
+        "M1p_delta": 4.059459335184699,
+        "M3_delta": 2.9721611598834583
+      },
+      {
+        "regime": "medium_partial_overlap",
+        "psd_overlap": 0.39484106960883825,
+        "wdo": 0.9826946204035755,
+        "M1p_delta": 3.0763843987398545,
+        "M3_delta": 1.4177583859912075
+      },
+      {
+        "regime": "medium_partial_overlap",
+        "psd_overlap": 0.2791182074141935,
+        "wdo": 0.9999999980036939,
+        "M1p_delta": 4.725558041379811,
+        "M3_delta": 3.5367910349931684
+      },
+      {
+        "regime": "medium_partial_overlap",
+        "psd_overlap": 0.39542414527488146,
+        "wdo": 0.992577097086266,
+        "M1p_delta": 3.451069259593508,
+        "M3_delta": 3.573461800805092
+      },
+      {
+        "regime": "medium_partial_overlap",
+        "psd_overlap": 0.42209226403083216,
+        "wdo": 0.9817759516948263,
+        "M1p_delta": 2.9080594295524893,
+        "M3_delta": 2.2300460142445386
+      },
+      {
+        "regime": "medium_partial_overlap",
+        "psd_overlap": 0.26662152925074245,
+        "wdo": 0.9999999987035568,
+        "M1p_delta": 5.27382204976646,
+        "M3_delta": 4.004483238530776
+      },
+      {
+        "regime": "medium_partial_overlap",
+        "psd_overlap": 0.29166921784321564,
+        "wdo": 0.9906284703453601,
+        "M1p_delta": 4.779864766049187,
+        "M3_delta": 4.921820205099928
+      },
+      {
+        "regime": "medium_partial_overlap",
+        "psd_overlap": 0.3793588313703021,
+        "wdo": 0.9748139788627856,
+        "M1p_delta": 3.321745812725057,
+        "M3_delta": 1.9525741398007077
+      },
+      {
+        "regime": "medium_partial_overlap",
+        "psd_overlap": 0.3014205056080399,
+        "wdo": 0.9999999977844868,
+        "M1p_delta": 2.9236022390780025,
+        "M3_delta": 3.5266041542220714
+      },
+      {
+        "regime": "medium_partial_overlap",
+        "psd_overlap": 0.39318303109269354,
+        "wdo": 0.9936520050791771,
+        "M1p_delta": 4.876695638784128,
+        "M3_delta": 3.552422629776077
+      },
+      {
+        "regime": "medium_partial_overlap",
+        "psd_overlap": 0.4326520973322844,
+        "wdo": 0.9789969662473795,
+        "M1p_delta": 1.0180817323318483,
+        "M3_delta": -0.7119161113615016
+      },
+      {
+        "regime": "medium_partial_overlap",
+        "psd_overlap": 0.22793821732831754,
+        "wdo": 0.9999999989032352,
+        "M1p_delta": 3.94494340387371,
+        "M3_delta": 2.308200200938966
+      },
+      {
+        "regime": "medium_partial_overlap",
+        "psd_overlap": 0.41231408229481503,
+        "wdo": 0.9946934090020755,
+        "M1p_delta": 4.781059498478716,
+        "M3_delta": 3.89048896380954
+      },
+      {
+        "regime": "medium_partial_overlap",
+        "psd_overlap": 0.4198283646153167,
+        "wdo": 0.9852944248792995,
+        "M1p_delta": 1.828946609052385,
+        "M3_delta": 0.2953331274115969
+      },
+      {
+        "regime": "high_crossing_same_band",
+        "psd_overlap": 0.7818082319036773,
+        "wdo": 0.9840125609315146,
+        "M1p_delta": 1.1600023534762671,
+        "M3_delta": 1.0473929545762584
+      },
+      {
+        "regime": "high_crossing_same_band",
+        "psd_overlap": 0.6560054040016092,
+        "wdo": 0.9835936350877551,
+        "M1p_delta": 1.3251880343657523,
+        "M3_delta": 1.0957911746754212
+      },
+      {
+        "regime": "high_crossing_same_band",
+        "psd_overlap": 0.6618517111492185,
+        "wdo": 0.989186164609796,
+        "M1p_delta": -0.3323697284002225,
+        "M3_delta": -0.1951074330125755
+      },
+      {
+        "regime": "high_crossing_same_band",
+        "psd_overlap": 0.7741365841977584,
+        "wdo": 0.9771465022938363,
+        "M1p_delta": 0.5967017991226835,
+        "M3_delta": 1.0597458313812136
+      },
+      {
+        "regime": "high_crossing_same_band",
+        "psd_overlap": 0.6147404385697108,
+        "wdo": 0.9731779452318757,
+        "M1p_delta": -0.6109258605495866,
+        "M3_delta": -0.6151363959942908
+      },
+      {
+        "regime": "high_crossing_same_band",
+        "psd_overlap": 0.7632419760901258,
+        "wdo": 0.988947747425166,
+        "M1p_delta": 0.8324954941863638,
+        "M3_delta": 1.119033693175064
+      },
+      {
+        "regime": "high_crossing_same_band",
+        "psd_overlap": 0.6853598500924912,
+        "wdo": 0.9836319174369977,
+        "M1p_delta": 0.2874261641633047,
+        "M3_delta": 1.4294595261444791
+      },
+      {
+        "regime": "high_crossing_same_band",
+        "psd_overlap": 0.6912548777088776,
+        "wdo": 0.9683023491555156,
+        "M1p_delta": 0.06258280910316216,
+        "M3_delta": 0.5204668647959522
+      },
+      {
+        "regime": "high_crossing_same_band",
+        "psd_overlap": 0.7450698407718283,
+        "wdo": 0.9876471959248339,
+        "M1p_delta": 0.3033175478373138,
+        "M3_delta": 1.1390585427414766
+      },
+      {
+        "regime": "high_crossing_same_band",
+        "psd_overlap": 0.6340123409588442,
+        "wdo": 0.9787147548027133,
+        "M1p_delta": 0.9962697452592382,
+        "M3_delta": 1.3319188370714723
+      },
+      {
+        "regime": "high_crossing_same_band",
+        "psd_overlap": 0.7693789144905482,
+        "wdo": 0.9715276132122366,
+        "M1p_delta": 0.9124240168225891,
+        "M3_delta": 0.8871832203232268
+      },
+      {
+        "regime": "high_crossing_same_band",
+        "psd_overlap": 0.7523447682425138,
+        "wdo": 0.9864475454004098,
+        "M1p_delta": -0.088861545793534,
+        "M3_delta": 0.9659729341429517
+      },
+      {
+        "regime": "high_crossing_same_band",
+        "psd_overlap": 0.6973345928556506,
+        "wdo": 0.9703483369920064,
+        "M1p_delta": 1.5047186203103546,
+        "M3_delta": 1.870728300549804
+      },
+      {
+        "regime": "high_crossing_same_band",
+        "psd_overlap": 0.7309843211962473,
+        "wdo": 0.9625096248367223,
+        "M1p_delta": 0.2744797958721382,
+        "M3_delta": 0.48176513197082294
+      },
+      {
+        "regime": "high_crossing_same_band",
+        "psd_overlap": 0.7396330625656219,
+        "wdo": 0.9881624413158739,
+        "M1p_delta": 0.39967246481731455,
+        "M3_delta": 1.1776394400072905
+      },
+      {
+        "regime": "high_crossing_same_band",
+        "psd_overlap": 0.7034907800274317,
+        "wdo": 0.97930563995079,
+        "M1p_delta": 0.9914840298456423,
+        "M3_delta": 1.3716309409937664
+      },
+      {
+        "regime": "high_crossing_same_band",
+        "psd_overlap": 0.6483420411728317,
+        "wdo": 0.9660583653727122,
+        "M1p_delta": -1.3731823077800627,
+        "M3_delta": -0.8382687725839544
+      },
+      {
+        "regime": "high_crossing_same_band",
+        "psd_overlap": 0.6799817702003721,
+        "wdo": 0.9873991861355291,
+        "M1p_delta": 0.17579034049038522,
+        "M3_delta": 1.0992139122680422
+      },
+      {
+        "regime": "high_crossing_same_band",
+        "psd_overlap": 0.7589752169485877,
+        "wdo": 0.951221132811567,
+        "M1p_delta": 1.4526633312151844,
+        "M3_delta": 1.0457699609578748
+      },
+      {
+        "regime": "high_crossing_same_band",
+        "psd_overlap": 0.5956058123086128,
+        "wdo": 0.9807444347530606,
+        "M1p_delta": -1.3967458370743464,
+        "M3_delta": -1.4957083509270888
+      }
+    ],
+    "wdo_regime_summary": {
+      "low_disjoint_bands": {
+        "mean_psd_overlap": 1.6018374981171035e-06,
+        "mean_wdo": 0.9999999996246345,
+        "mean_M3_delta": 14.458135699253628,
+        "mean_M1p_delta": 8.551987905215501
+      },
+      "medium_partial_overlap": {
+        "mean_psd_overlap": 0.3566564861042945,
+        "mean_wdo": 0.9888764942042835,
+        "mean_M3_delta": 2.792266425705341,
+        "mean_M1p_delta": 3.550850608139703
+      },
+      "high_crossing_same_band": {
+        "mean_psd_overlap": 0.704177626772628,
+        "mean_wdo": 0.9779042546840457,
+        "mean_M3_delta": 0.7249275156628603,
+        "mean_M1p_delta": 0.3736565633644971
+      }
+    },
+    "stress_fixed": {
+      "lowpass_12khz_white_snr5": {
+        "n": 20,
+        "nominal_snr_db": 5.0,
+        "achieved_snr_db_mean": 4.999999999996254,
+        "M1p_wiener_target_only": 3.7177589414790697,
+        "M3_nmf_target_only": 3.264993878243538
+      },
+      "impulsive_ping_rescaled_snr5": {
+        "n": 20,
+        "nominal_snr_db": 5.0,
+        "achieved_snr_db_mean": 4.999999999983737,
+        "M1p_wiener_target_only": 4.444890676982345,
+        "M3_nmf_target_only": 3.4142604881835275
+      }
+    },
+    "paired_surrogate_2x2_M3": {
+      "orig_train__orig_test": 3.35787782578194,
+      "orig_train__surr_test": 3.585257479918762,
+      "surr_train__orig_test": 2.1852511005412425,
+      "surr_train__surr_test": 4.139836713249325
+    },
+    "bw_filter_only_clarification": {
+      "gate2e_filter_only_bandlimited_truth_vs_fullband_truth_absolute_sisdr_db": -1.235,
+      "gate2e_bandlimited_M3_vs_fullband_truth_delta_sisdr_db": -5.915,
+      "gate2e_bandlimited_M3_vs_commonband_truth_delta_sisdr_db": -1.449,
+      "note": "-1.235 dB is absolute SI-SDR(bandlimited_truth, fullband_truth), distinct from delta SI-SDR."
+    }
+  }
+}

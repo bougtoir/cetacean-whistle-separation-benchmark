@@ -1,0 +1,86 @@
+{
+  "utc_frozen": "2026-12-24T05:22:18Z",
+  "protocol_version": "gate2e.1-v2.1",
+  "task_scope": "bounded_engineering_benchmark_followup",
+  "frozen_code_git_sha": "6c20370a467311f3bbe1c58801507d0a9aa87609",
+  "expected_config_sha256": "4403551938919bab2cbea48f37b98b4d5fdca50a55e879f6e7f82b6cfaba715a",
+  "manifest_sha256": {
+    "docs/GATE2E_DCLDE2011_RECORDING_MANIFEST.csv": "c6fbe236d2f1f5dace83f2f1a87e9f9547252fc721fa3bd25b5d4870688f92bd",
+    "docs/GATE2E_DCLDE2011_EVENT_MANIFEST.csv": "902daa5a10c73f5257dc4ccc471c034ae39ee3d843780a1d4a6d860a8e7ed372",
+    "docs/RECONCILED_RECORDING_INVENTORY.csv": "f2d27e0208d9f706af7fe1b9995883e0dec3d3d3c9305a2e3e2414b703181c55",
+    "docs/GATE2E_1_C2_TRAIN_EVENT_MANIFEST.csv": "e03a28f9a1d32508543e697f3d93ba90d3f78a225e1a83897f44470b8ca0bdf6",
+    "docs/GATE2E_1_C2_WINDOW_MANIFEST.csv": "53abf82fa9a450daf697065dad460637d0beddce704aefbce02f9ee46bf09928",
+    "docs/GATE2E_1_C1_BALANCED_PAIRING_MANIFEST.csv": "8d62aadd9be43e22f6b2a0d692e32e9fb22cf5f95edfbdbdaf83bcde31daee4a",
+    "docs/GATE2E_1_AZORES_BACKGROUND_MANIFEST.csv": "2ab019bde79c0c6043d28c3ffd2d8cb970ce42d6f01ca90e8241ec350d914ee5"
+  },
+  "config_snapshot": {
+    "protocol_version": "gate2e.1-v2.1",
+    "task_scope": "bounded_engineering_benchmark_followup",
+    "gate2e_1_author_approved": true,
+    "legacy_confirmatory_gate2_status": "DATA_HOLD",
+    "random_seed": 202612241,
+    "cpu_wall_hour_cap": 2.0,
+    "gpu_allowed": false,
+    "frozen_manifests": [
+      "docs/GATE2E_DCLDE2011_RECORDING_MANIFEST.csv",
+      "docs/GATE2E_DCLDE2011_EVENT_MANIFEST.csv",
+      "docs/RECONCILED_RECORDING_INVENTORY.csv",
+      "docs/GATE2E_1_C2_TRAIN_EVENT_MANIFEST.csv",
+      "docs/GATE2E_1_C2_WINDOW_MANIFEST.csv",
+      "docs/GATE2E_1_C1_BALANCED_PAIRING_MANIFEST.csv",
+      "docs/GATE2E_1_AZORES_BACKGROUND_MANIFEST.csv"
+    ],
+    "exp_c2_natural_tracking": {
+      "sr_hz": 96000,
+      "window_dur_s": 10.0,
+      "f_min_hz": 2000.0,
+      "f_max_hz": 43200.0,
+      "min_dur_s": 0.15,
+      "n_components": 12,
+      "primary_matching": {
+        "min_time_overlap_s": 0.15,
+        "min_rel_overlap_gt": 0.3,
+        "min_rel_overlap_pred": 0.3,
+        "max_freq_err_hz": 1500.0
+      },
+      "sensitivity_legacy_matching": {
+        "min_time_overlap_s": 0.1,
+        "min_rel_overlap_gt": 0.0,
+        "min_rel_overlap_pred": 0.0,
+        "max_freq_err_hz": 1500.0
+      },
+      "frontends": [
+        "raw",
+        "M0_bandpass",
+        "M1p_wiener_target_only",
+        "M3_nmf_target_only",
+        "TF_ridge_mask"
+      ]
+    },
+    "exp_b_background_confounding": {
+      "sr_hz": 96000,
+      "n_folds": 5,
+      "sir_db": 0.0,
+      "matched_n_components": 12,
+      "matched_train_seconds_per_species": 2.0,
+      "counterfactual_n_trials_per_fold": 8,
+      "counterfactual_snr_db": 5.0
+    },
+    "exp_c1_balanced_stress": {
+      "sr_hz": 96000,
+      "nominal_sir_db": 0.0,
+      "n_components": 12,
+      "cohorts": [
+        "SoCal_Tursiops_vs_Delphinus",
+        "Palmyra_Tursiops_vs_Peponocephala"
+      ]
+    },
+    "exp_a_semantic_fixes": {
+      "sr_hz": 96000,
+      "n_trials_per_condition": 20,
+      "snr_db": 5.0,
+      "sir_db": 0.0,
+      "n_components": 12
+    }
+  }
+}

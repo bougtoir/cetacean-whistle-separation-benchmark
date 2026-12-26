@@ -1,0 +1,37 @@
+{
+  "source_wip_repo": "github.com/bougtoir/wip",
+  "source_wip_subdir": "cetacean_applied_acoustics",
+  "candidate_public_repo": "github.com/bougtoir/cetacean-whistle-separation-benchmark",
+  "public_repo_status": "CANDIDATE_UNPUBLISHED_PENDING_AUTHOR_APPROVAL",
+  "gate2e": {
+    "frozen_code_git_sha": "2419c3bfe877b9907ec67d743a4efede99096c31",
+    "freeze_receipt": "docs/GATE2E_FREEZE_RECEIPT.json",
+    "non_algorithmic_patches_since_freeze": [
+      "scripts/run_gate2e_benchmark.py: standalone/subdir REPO_DIR resolution (1 line)",
+      "src/gate2e_guard.py: fail-closed cross-repo provenance file-SHA-256 verification"
+    ],
+    "core_code_sha256": {
+      "src/acoustic_qc.py": "13cc42792c9da84802a9edcf8cb198c080e44f9dd7abe8d9b91e4eaa6485ae68",
+      "src/gate2e_baselines.py": "13ec0e578371f5d3d8c87662bc45d99ac55596b620f0ab77e45349501a05841d",
+      "src/gate2e_guard.py": "2f93902ac94616f42c98dd7d968bc835e13a2b9c7af0ebb0defcca788b67a828",
+      "src/silbido_parser.py": "6b8127b36e9b97f9a5b9fa2cc64a1d4568ed48e43252200bfa01680657f1abb7",
+      "src/surrogates.py": "8f248aa1d5cb5336e36031e6638514c61ead4775ddd49fba76eb57ec78443875",
+      "scripts/run_gate2e_benchmark.py": "b3de0a67dd182e7b2386353e63087b56821c04db4226b0fc257bbd3194a96edc"
+    }
+  },
+  "gate2e_1": {
+    "frozen_code_git_sha": "6c20370a467311f3bbe1c58801507d0a9aa87609",
+    "freeze_receipt": "docs/GATE2E_1_FREEZE_RECEIPT.json",
+    "non_algorithmic_patches_since_freeze": [
+      "scripts/run_gate2e_1_benchmark.py: dynamic read of bandwidth summary from results/gate2e_benchmark_summary.json (removed hardcoded literals) + standalone/subdir REPO_DIR resolution",
+      "src/gate2e_1_guard.py: fail-closed cross-repo provenance file-SHA-256 verification"
+    ],
+    "core_code_sha256": {
+      "src/gate2e_1_guard.py": "4e6e05662f3fd6375cfe0da74b8e7ca171bb4c2c4512c88824bf86af85284f4f",
+      "src/gate2e_baselines.py": "13ec0e578371f5d3d8c87662bc45d99ac55596b620f0ab77e45349501a05841d",
+      "src/silbido_parser.py": "6b8127b36e9b97f9a5b9fa2cc64a1d4568ed48e43252200bfa01680657f1abb7",
+      "src/surrogates.py": "8f248aa1d5cb5336e36031e6638514c61ead4775ddd49fba76eb57ec78443875",
+      "scripts/run_gate2e_1_benchmark.py": "c699afad34b63538bffe590f5de18429cc40a01fd6b09ef96f30769196083353"
+    }
+  }
+}

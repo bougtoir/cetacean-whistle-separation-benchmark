@@ -1,0 +1,50 @@
+{
+  "c2": {
+    "shared_official_deployments_excluded_from_train": [
+      "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24",
+      "Palmyra_Atoll:Palmyra_TowedArray:2007-09-27",
+      "Palmyra_Atoll:Palmyra_TowedArray:2007-10-11"
+    ],
+    "c2_primary_train_events": 28,
+    "c2_primary_train_deployments": 14,
+    "c2_eval_recordings": 20,
+    "c2_eval_deployments": 17,
+    "c2_total_10s_windows": 246,
+    "c2_strictly_new_windows": 226,
+    "c2_overlaps_legacy_windows": 20,
+    "c2_density_counts": {
+      "3plus_contours": 212,
+      "0_no_annotated": 17,
+      "1_contour": 9,
+      "2_contours": 8
+    }
+  },
+  "c1": {
+    "SoCal_Tursiops_vs_Delphinus": {
+      "candidate_target_deployments": 3,
+      "candidate_interf_deployments": 14,
+      "participating_test_target_deployments": 3,
+      "participating_test_interf_deployments": 14,
+      "shared_deployments_isolated_in_same_fold": [
+        "SoCal_Bight:SCI_DippedHydrophone:2006-08-14"
+      ],
+      "total_balanced_pairs": 26
+    },
+    "Palmyra_Tursiops_vs_Peponocephala": {
+      "candidate_target_deployments": 3,
+      "candidate_interf_deployments": 8,
+      "participating_test_target_deployments": 3,
+      "participating_test_interf_deployments": 8,
+      "shared_deployments_isolated_in_same_fold": [
+        "Palmyra_Atoll:Palmyra_TowedArray:2007-09-24"
+      ],
+      "total_balanced_pairs": 15
+    }
+  },
+  "azores_bg": {
+    "total_azores_clips": 207,
+    "clean_bg_candidates_atten_le_minus6db": 47,
+    "suspected_residual_whistle_clips": 160,
+    "median_whistle_band_atten_db": -1.954
+  }
+}

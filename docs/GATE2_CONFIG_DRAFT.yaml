@@ -1,0 +1,82 @@
+# Gate 2 Confirmatory Run Configuration Draft (Machine-Readable Freeze Template)
+# DEFAULT STATE: UNRESOLVED & BLOCKED — entry guard refuses execution until resolved.
+
+schema_version: "1.6.0"
+status: "UNRESOLVED"
+author_approved: false
+data_readiness_state: "DATA_HOLD"
+
+freeze_metadata:
+  code_git_sha: "UNRESOLVED"
+  config_sha256: "UNRESOLVED"
+  data_manifest_sha256: "UNRESOLVED"
+  split_manifest_sha256: "UNRESOLVED"
+  confirmatory_corpus_id: "UNRESOLVED"
+  confirmatory_corpus_doi_or_version: "UNRESOLVED"
+  confirmatory_corpus_license: "UNRESOLVED"
+
+independence_requirements:
+  split_hierarchy_level: "deployment_date"
+  min_independent_test_clusters_per_side: 12
+  allow_source_recording_as_session_substitute: false
+  allow_unseen_individual_claims: false  # requires verified individual_id labels
+  prohibited_dev_datasets:
+    - "AZORES_ZENODO_23927414"
+    - "WATKINS_WMMS_PARQUET"
+
+pre_metric_exclusion_rules:
+  drop_exact_raw_sha256_duplicates: true
+  drop_exact_pcm_sha256_duplicates: true
+  drop_cross_archive_dev_matches: true
+  max_clipped_sample_fraction: 0.01
+  clipping_full_scale_threshold: 0.999
+  min_active_duration_s: 0.5
+  require_non_null_deployment_date: true
+
+primary_confirmatory_family_F1:
+  multiplicity_method: "Holm-Bonferroni"
+  family_wise_alpha: 0.05
+  mpid_db: 1.5
+  primary_sir_db: 0.0
+  snr_db: 20.0
+  bootstrap_method: "two_way_pigeonhole_cluster"
+  n_bootstrap: 5000
+  contrasts:
+    - id: "H1a-1"
+      task: "T2"
+      arm_a: "M3_NMF_TwoClass"
+      arm_b: "M1_Stationary_PSD"
+      direction: "A > B"
+    - id: "H1a-2"
+      task: "T2"
+      arm_a: "M3_NMF_TwoClass_orig_x_orig"
+      arm_b: "M3_NMF_TwoClass_phase_rand_x_phase_rand"
+      n_nested_surrogate_seeds: 10
+      direction: "A > B"
+    - id: "H1b-1"
+      task: "T2"
+      arm_a: "M3_NMF_TwoClass_native_fullband"
+      arm_b: "M3_NMF_TwoClass_bandlimited_0.5_7.5kHz_same_SR"
+      direction: "A != B"
+
+secondary_and_exploratory:
+  h1a_wdo_exploratory:
+    enabled: true
+    label: "EXPLORATORY_ORACLE_COVARIATE"
+    stft_nperseg_sensitivity: [256, 512, 1024]
+    wdo_tau_db: 0.0
+  h1b_secondary_non_cartesian:
+    block_scales_ms: [10, 20, 50, 100, 200]
+    taper_rule: "min(1ms, 0.1 * block_len)"
+    bandwidth_vs_decimation_paired: true
+    mixed_category_interferer_paired: true
+  h1c_descriptive_pareto:
+    t1_models: ["Unsupervised_NMF_T1", "BioCPPNet_Style_UNet_T1"]
+    t2_models: ["M0_Bandpass", "M1_Stationary_PSD", "M1p_Wiener_TargetOnly", "M3_NMF_TargetOnly_UBM", "M3_NMF_TwoClass", "M3_Mismatched_Dict", "TF_Ridge_Mask_Proxy", "Target_Conditioned_UNet_T2"]
+    gpu_stage_approved: false
+
+reproducibility:
+  master_seed: 20261223
+  deterministic_single_vm: true
+  max_cpu_wall_hours: 2.0
+  max_gpu_hours: 0.0  # remains 0.0 until explicit author GPU approval
