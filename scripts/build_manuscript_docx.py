@@ -1029,8 +1029,8 @@ def build_main_manuscript(can: dict[str, Any], refs_by_id: dict[str, dict[str, A
         "[AUTHOR TO CONFIRM final AI disclosure wording against Elsevier policy.]\n"
         "Data and code availability: Public source archives are accessible via Zenodo (Azores: https://doi.org/10.5281/zenodo.23927414) "
         "and NOAA NCEI (DCLDE 2011: https://doi.org/10.25921/wsnc-js16). Minimal reproduction code, frozen configurations, "
-        "manifests, acquisition scripts, and tests are prepared for release in a public repository upon author approval "
-        "[AUTHOR TO CONFIRM public repository URL prior to submission]."
+        "manifests, acquisition scripts, frozen aggregate reference outputs, and automated tests are publicly available at "
+        "https://github.com/bougtoir/cetacean-whistle-separation-benchmark (no third-party raw audio or annotations are redistributed)."
     )
 
     # References
@@ -1158,6 +1158,8 @@ def build_auxiliary_docs(can: dict[str, Any]) -> dict[str, Any]:
         d_cl,
         "By presenting these bounded and negative engineering findings transparently, I aim to equip underwater acoustics "
         "researchers and PAM engineers with concrete evaluation safeguards rather than overstating ideal-condition benchmarks. "
+        "Minimal CPU-only reproduction code, frozen configurations, manifests, acquisition scripts, and automated tests are "
+        "publicly available at https://github.com/bougtoir/cetacean-whistle-separation-benchmark. "
         "[AUTHOR TO CONFIRM: I confirm that this manuscript is original, has not been published elsewhere, is not under "
         "consideration by another journal, and that I have no competing interests to disclose.]"
     )
@@ -1189,8 +1191,8 @@ def build_auxiliary_docs(can: dict[str, Any]) -> dict[str, Any]:
         d_dec,
         "External public archives: Zenodo 10.5281/zenodo.23927414 (Azores, CC-BY-4.0) and NOAA NCEI 10.25921/wsnc-js16 "
         "(DCLDE 2011). Third-party raw audio and annotations are not redistributed; minimal reproduction code, frozen "
-        "configurations, manifests, acquisition scripts, and tests are prepared for public repository release upon author "
-        "approval [AUTHOR TO CONFIRM public repository URL prior to submission].",
+        "configurations, manifests, acquisition scripts, frozen aggregate reference outputs, and tests are publicly available "
+        "at https://github.com/bougtoir/cetacean-whistle-separation-benchmark.",
         bold_prefix="Data & Code Availability: ",
     )
     d_dec.save(os.path.join(MS_DIR, "declarations_and_statements.docx"))

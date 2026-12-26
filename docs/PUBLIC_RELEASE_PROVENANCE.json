@@ -2,7 +2,9 @@
   "source_wip_repo": "github.com/bougtoir/wip",
   "source_wip_subdir": "cetacean_applied_acoustics",
   "candidate_public_repo": "github.com/bougtoir/cetacean-whistle-separation-benchmark",
-  "public_repo_status": "CANDIDATE_UNPUBLISHED_PENDING_AUTHOR_APPROVAL",
+  "public_repo_url": "https://github.com/bougtoir/cetacean-whistle-separation-benchmark",
+  "public_repo_status": "PUBLISHED_PUBLIC_MAIN",
+  "wip_pr979_merge_commit": "da492ac76a1e407e3a46f60c3a2092df36972209",
   "gate2e": {
     "frozen_code_git_sha": "2419c3bfe877b9907ec67d743a4efede99096c31",
     "freeze_receipt": "docs/GATE2E_FREEZE_RECEIPT.json",
