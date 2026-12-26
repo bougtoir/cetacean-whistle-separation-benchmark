@@ -39,10 +39,9 @@ pip install -r requirements.txt
 # 1. Acquire & SHA-256-verify public datasets
 PYTHONPATH=. python3 scripts/acquire_public_data.py --download
 
-# 2. Build local DCLDE 2011 contour index from acquired .ann files (not redistributed in repo)
+# 2. Build local DCLDE 2011 contour index and Gate 2E.1 manifest summary from acquired data
 PYTHONPATH=. python3 scripts/curate_gate2e_dclde2011.py
-#    (Optional) Regenerate Gate 2E.1 manifests if auditing manifest construction:
-#    PYTHONPATH=. python3 scripts/build_gate2e_1_manifests.py
+PYTHONPATH=. python3 scripts/build_gate2e_1_manifests.py
 
 # 3. Re-run frozen Gate 2E (~9 min CPU) and Gate 2E.1 (~41 min CPU) benchmarks
 #    Both enforce fail-closed freeze receipt, config/manifest SHA-256, and provenance code hash checks.

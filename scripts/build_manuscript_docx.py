@@ -1305,10 +1305,36 @@ def build_auxiliary_docs(can: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def _render_preview_pdfs() -> None:
+    import shutil
+    import subprocess
+    soffice = shutil.which("soffice")
+    if not soffice:
+        return
+    for src_name, dst_name in [
+        ("manuscript.docx", "manuscript_preview.pdf"),
+        ("supplement.docx", "supplement_preview.pdf"),
+    ]:
+        src_p = os.path.join(MS_DIR, src_name)
+        if not os.path.exists(src_p):
+            continue
+        subprocess.run(
+            [soffice, "--headless", "--convert-to", "pdf", "--outdir", MS_DIR, src_p],
+            check=True,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+        gen_pdf = os.path.join(MS_DIR, src_name.replace(".docx", ".pdf"))
+        dst_pdf = os.path.join(MS_DIR, dst_name)
+        if os.path.exists(gen_pdf):
+            os.replace(gen_pdf, dst_pdf)
+
+
 def main() -> None:
     can, refs_by_id = load_sources()
     ms_audit = build_main_manuscript(can, refs_by_id)
     aux_audit = build_auxiliary_docs(can)
+    _render_preview_pdfs()
     out = {**ms_audit, **aux_audit}
     audit_p = os.path.join(RESULTS, "manuscript_build_audit.json")
     with open(audit_p, "w", encoding="utf-8") as fp:
